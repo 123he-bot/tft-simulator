@@ -182,8 +182,9 @@ window.TFT = window.TFT || {};
     const cd = D.compData && D.compData[D.currentSlug];
     return cd && cd.snapshots && cd.snapshots.tiers ? cd.snapshots : null;
   }
-  function sd() { return (D.raw && D.raw.s18Stats) || null; }
-  function hasRealS18() { return D.currentSlug === 's18' && !!sd() && !!sd().items; }
+  function sd() { return (D.raw && D.raw[(D.currentSlug || '') + 'Stats']) || null; }
+  function hasRealStats() { return !!sd() && !!sd().items; }
+  function setLabel() { return (D.currentSlug || '').toUpperCase(); }
 
   function tierList() {
     const snap = compSnap();
@@ -461,7 +462,6 @@ window.TFT = window.TFT || {};
   /* ==================== 羁绊数据 ==================== */
   let traitMeta = null;
   function traitInfo(name) {
-    if (D.currentSlug !== 's18') return null;
     if (!traitMeta) {
       traitMeta = {};
       ((sd() && sd().traits) || []).forEach(function (t) { if (t && t.name) traitMeta[t.name] = t; });
@@ -621,8 +621,8 @@ window.TFT = window.TFT || {};
       const add = function (n) { if (n && n.length >= 2 && !seen[n]) { seen[n] = 1; names.push(n); } };
       names = [];
       D.traits().forEach(function (t) { add(t && t.name); });
-      // S18 的真实统计里可能还有目录未收录的羁绊名，只在该赛季合并
-      if (slug === 's18') ((sd() && sd().traits) || []).forEach(function (t) { add(t && t.name); });
+      // 第三方统计里可能还有目录未收录的羁绊名，存在统计时一并合并
+      if (sd()) ((sd() && sd().traits) || []).forEach(function (t) { add(t && t.name); });
       names.sort(function (a, b) { return b.length - a.length; });
       traitNamesCache[slug] = names;
     }
@@ -638,7 +638,7 @@ window.TFT = window.TFT || {};
 
   function augOriginOf(a) {
     const id = String((a && a.id) || '');
-    if (/^DA_/.test(id)) return { key: 'new', label: (D.currentSlug || 's18').toUpperCase() + ' 新增' };
+    if (/^DA_/.test(id)) return { key: 'new', label: (D.currentSlug || 's19').toUpperCase() + ' 新增' };
     const m = /^TFT(\d+)_/.exec(id);
     if (m && Number(m[1]) < 18) return { key: 'legacy', label: '继承 S' + m[1] };
     return { key: 'legacy', label: '历史目录' };
@@ -834,25 +834,25 @@ window.TFT = window.TFT || {};
     const st = sd();
     const comps = compsForTier(S.tier);
     const units = unitAgg(S.tier);
-    const items = hasRealS18() ? itemRowsReal() : itemRowsFromComps(S.tier);
-    const augs = hasRealS18() ? augRowsReal() : augRowsLegacy(S.tier);
+    const items = hasRealStats() ? itemRowsReal() : itemRowsFromComps(S.tier);
+    const augs = hasRealStats() ? augRowsReal() : augRowsLegacy(S.tier);
     const cd = D.compData && D.compData[D.currentSlug];
     const meta = D.meta || {};
     const real = !!(cd && cd.comps && cd.comps.length);
     const heroStats = [
       { v: comps.length || '—', k: real ? '真实阵容' : '站内阵容', s: real ? 'OP.GG 段位快照' : 'Meta / 本地推断' },
       { v: units.length || '—', k: '棋子覆盖', s: '全赛季目录 · 当前段位聚合' },
-      { v: (items && items.length) || '—', k: hasRealS18() ? '装备统计' : '装备条目', s: hasRealS18() ? '真实对局样本' : '官方目录 + 阵容携带' },
-      { v: (augs && augs.length) || '—', k: '强化符文', s: hasRealS18() ? '含专家评级' : '站内适配排序' }
+      { v: (items && items.length) || '—', k: hasRealStats() ? '装备统计' : '装备条目', s: hasRealStats() ? '真实对局样本' : '官方目录 + 阵容携带' },
+      { v: (augs && augs.length) || '—', k: '强化符文', s: hasRealStats() ? '含专家评级' : '站内适配排序' }
     ];
     const patch = (st && st.patch) || (cd && cd.patch) || meta.updatedAt || '—';
     const fetched = (st && st.fetchedAt) || (cd && cd.fetchedAt) || meta.fetchedAt || meta.updatedAt || '';
     root.innerHTML =
       '<section class="dc-hero">' +
         '<div class="dc-hero-main">' +
-          '<div class="dc-kicker">DATA CENTER · ' + esc(slug) + (hasRealS18() ? ' · PATCH ' + esc(patch) : ' · 历史档案') + '</div>' +
+          '<div class="dc-kicker">DATA CENTER · ' + esc(slug) + (hasRealStats() ? ' · PATCH ' + esc(patch) : ' · 历史档案') + '</div>' +
           '<h1 class="dc-title">数据中心</h1>' +
-          '<p class="dc-sub">' + (hasRealS18()
+          '<p class="dc-sub">' + (hasRealStats()
             ? '把当前赛季的真实阵容、装备对局统计、羁绊表现与强化符文拆成可检索的数据表：先看结论，再下钻到阵容、棋子与携带者。'
             : '当前赛季没有官方对局统计：这里汇总官方棋子 / 羁绊 / 装备 / 符文目录与站内阵容结构，缺失的胜率、均名与评级显示「—」，不做估算。') + '</p>' +
           '<div class="dc-hero-tags"><span>阵容 ' + comps.length + ' 套</span>' +
@@ -861,7 +861,7 @@ window.TFT = window.TFT || {};
               : S.tab === 'about'
                 ? '<span>数据口径与评级定义</span>'
                 : '<span>段位 ' + esc(tierLabel()) + '</span>') +
-            (hasRealS18()
+            (hasRealStats()
               ? '<span>更新 ' + esc(String(fetched).slice(0, 16) || '—') + '</span>'
               : '<span>历史档案 · 无对局统计</span>') +
             '<span>不估算缺失数据</span></div>' +
@@ -1014,9 +1014,9 @@ window.TFT = window.TFT || {};
   }
 
   function renderTrends() {
-    if (D.currentSlug !== 's18') {
+    if (D.currentSlug !== 's19') {
       return '<section class="dc-panel"><div class="dc-empty">' + esc((D.currentSlug || '').toUpperCase()) +
-        ' 暂无归档快照。趋势与差异从 S18 起按每日抓取归档，历史赛季不做回溯推测；切换到 S18 可查看现有快照与版本差异。</div>' +
+        ' 暂无归档快照。趋势与差异从 S19 起按每日抓取归档，历史赛季不做回溯推测；切换到 S19 可查看现有快照与版本差异。</div>' +
         note('趋势与差异只读取 data/archive/ 中真实归档的快照，不估算、不虚构历史赛季趋势。') + '</section>';
     }
     const t = D.raw.trend;
@@ -1046,7 +1046,7 @@ window.TFT = window.TFT || {};
       const from = (diff.from.archivedAt || diff.from.file || '').replace(/^snapshot_/, '').replace(/\.json$/, '').replace('_', ' ');
       const to = (diff.to.archivedAt || diff.to.file || '').replace(/^snapshot_/, '').replace(/\.json$/, '').replace('_', ' ');
       const firstTime = function (flag) {
-        return flag ? '' : '<div class="dc-diff-note">上一份快照尚无 S18 数据，本项从下一份快照开始展示实际变化；当前为首次接入。</div>';
+        return flag ? '' : '<div class="dc-diff-note">上一份快照尚无 S19 数据，本项从下一份快照开始展示实际变化；当前为首次接入。</div>';
       };
       const movers = (diff.itemMovers || []).filter(function (m) { return Math.abs(m.delta) > 0.001; });
       return '<div class="dc-diff-head"><b>' + esc(from) + ' → ' + esc(to) + '</b>' +
@@ -1072,7 +1072,7 @@ window.TFT = window.TFT || {};
         { v: esc(String(last.compTotal || '—')), k: '最新阵容数', s: '装备 ' + (last.itemTotal || '—') + ' · 符文 ' + (last.augTotal || '—') }
       ]) +
       (all.length > 12 ? note('趋势图仅展示最近 12 份快照，更早数据仍保留在 data/archive/。') : '') +
-      '<div class="dc-charts one">' + trendChart('阵容评级分布', '每份快照的 S18 阵容档位数量', labels, compSeries, ' 套') + '</div>' +
+      '<div class="dc-charts one">' + trendChart('阵容评级分布', '每份快照的 S19 阵容档位数量', labels, compSeries, ' 套') + '</div>' +
       '<div class="dc-charts two">' +
         trendChart('装备评级分布', '同类装备按均名分位', labels, itemSeries, ' 件') +
         trendChart('符文评级分布', 'OP.GG 专家评级', labels, augSeries, ' 条') +
@@ -1090,14 +1090,18 @@ window.TFT = window.TFT || {};
     const fetched = st.fetchedAt || meta.fetchedAt || meta.updatedAt || '—';
     const tiers = tierList();
     const rows = [
-      { k: 'S18 阵容与段位统计', v: 'OP.GG TFT 阵容页', f: 'data/comps.json', d: '按段位抓取的 S18 阵容档位、均名、前四率、登顶率、选取率与对局数。' },
-      { k: 'S18 装备对局统计', v: 'OP.GG 装备页', f: 'data/s18_stats.json', d: '装备出场数、均名、前四率、登顶率与常见携带者。' },
-      { k: 'S18 强化符文专家评级', v: 'OP.GG 符文页', f: 'data/s18_stats.json', d: 'OP / S / A / B 级专家评级；未覆盖的符文显示「—」。' },
+      { k: 'S19 阵容与段位统计', v: 'OP.GG TFT 阵容页', f: 'data/comps.json', d: '按段位抓取的 S19 阵容档位、均名、前四率、登顶率、选取率与对局数；OP.GG 当前为近 72 小时窗口。' },
+      { k: 'S19 装备对局统计', v: 'OP.GG 装备页', f: 'data/s19_stats.json', d: '145 件装备的出场数、均名、前四率、登顶率与常见携带者。' },
+      { k: 'S19 强化符文专家评级', v: 'OP.GG 符文页', f: 'data/s19_stats.json', d: '351 条符文目录与中文描述，OP / S / A / B 级专家评级覆盖 337 条；未覆盖的符文显示「—」。' },
+      { k: 'S19 棋子与羁绊', v: 'OP.GG 中文站（Riot 游戏文件）', f: 'data/s19.json', d: '94 个棋子（K/DA、真实伤害等独立形态分别保留）、47 条羁绊；技能与羁绊描述为中文原文。' },
+      { k: 'S18 阵容与段位统计', v: 'OP.GG TFT 阵容页', f: 'data/comps.json', d: 'S18 归档的 55 套阵容与各段位快照，作为历史赛季保留，不随 S19 刷新。' },
+      { k: 'S18 装备与符文统计', v: 'OP.GG 装备 / 符文页', f: 'data/s18_stats.json', d: 'S18 归档的 136 件装备统计与 594 条符文专家评级（历史数据）。' },
+      { k: 'S18 棋子与羁绊', v: '第三方站点 + OP.GG 目录混合', f: 'data/s18.json', d: '65 个棋子 / 35 条羁绊；名称、费用、图标用 OP.GG 目录补全，技能文本为英文原文。' },
       { k: 'S17 历史阵容', v: 'MetaTFT', f: 'data/meta.json', d: 'S17 归档的静态 meta 档位与羁绊结构；逐阵容胜率已被官方归档，站内不做估算。' },
       { k: 'S16 及更早阵容', v: '站内规则推断', f: 'data/s13–s16.json 等', d: '按该赛季真实棋子 / 羁绊 / 费用规则生成 24 套参考阵容，不含胜率或对局数。' },
-      { k: '历史赛季图鉴', v: 'Riot CommunityDragon', f: 'data/s3–s17.json', d: 'S3 / S7 / S13–S17 的棋子、羁绊、费用、技能与图标；缺失字段按官方目录补齐。' },
-      { k: '符文 / 装备全量目录', v: 'Riot CommunityDragon', f: 'data/augments.full.json、data/items.full.json', d: '图标、描述、稀有度、配方等静态目录，按 sets 字段归属到各赛季。' },
-      { k: 'S18 棋子与羁绊', v: '第三方站点 + OP.GG 目录混合', f: 'data/s18.json', d: '棋子/羁绊结构来自第三方，名称、费用、图标用 OP.GG 目录补全；技能文本保持第三方。' }
+      { k: '历史赛季图鉴', v: 'Riot CommunityDragon', f: 'data/s3–s18.json', d: 'S3 / S7 / S13–S18 的棋子、羁绊、费用、技能与图标；缺失字段按官方目录补齐。' },
+      { k: '符文 / 装备全量目录', v: 'Riot CommunityDragon + OP.GG', f: 'data/augments.full.json、data/items.full.json', d: '图标、描述、稀有度、配方等静态目录，按 sets 字段归属到各赛季。' },
+      { k: '阵容站位口径', v: 'OP.GG 采样 + 站内补位', f: 'data/comps.json', d: 'OP.GG 提供站位坐标时直接使用；S19 页面未给出坐标，按职业与射程补位并明确标注，不冒充官方站位。' }
     ];
     const gradeRows = [
       { k: 'OP / S / A / B / C / D', v: '阵容评级', d: '沿用 OP.GG 阵容档位，不是站内二次计算。' },
@@ -1110,7 +1114,7 @@ window.TFT = window.TFT || {};
       '<div class="dc-about-hero">' +
         '<h2>数据口径说明</h2>' +
         '<p>本站是本地 TFT 模拟器的静态数据页，所有数字都来自实际抓取的公开数据；缺失就显示「—」，不做估算、插值或虚构样本。</p>' +
-        '<div class="dc-hero-tags"><span>S18 补丁 ' + esc(String(patch)) + '</span><span>抓取 ' + esc(String(fetched).slice(0, 16)) + '</span><span>段位 ' + esc(tiers.map(function (x) { return x.label; }).join(' / ')) + '</span></div>' +
+        '<div class="dc-hero-tags"><span>' + esc(setLabel()) + ' 补丁 ' + esc(String(patch)) + '</span><span>抓取 ' + esc(String(fetched).slice(0, 16)) + '</span><span>段位 ' + esc(tiers.map(function (x) { return x.label; }).join(' / ')) + '</span></div>' +
       '</div>' +
       '<div class="dc-subhead"><b>数据来源</b><em>抓取后写入 data/*.json</em></div>' +
       '<div class="dc-table-wrap"><table class="dc-table dc-about-table"><thead><tr><th>数据项</th><th>来源</th><th>本地文件</th><th>说明</th></tr></thead><tbody>' +
@@ -1125,7 +1129,7 @@ window.TFT = window.TFT || {};
       '<div class="dc-subhead"><b>更新与快照</b><em>GitHub Actions 每日任务</em></div>' +
       '<div class="dc-about-grid">' +
         '<div class="dc-chart-card"><div class="dc-chart-head"><b>更新频率</b><em>北京时间每日 09:30</em></div><p class="dc-prose">GitHub Actions 定时抓取 OP.GG 与 CommunityDragon；数据没有变化时不会产生提交，抓取失败时线上保留上一份成功数据。</p></div>' +
-        '<div class="dc-chart-card"><div class="dc-chart-head"><b>快照与趋势</b><em>最多 50 份</em></div><p class="dc-prose">每次抓取后把精简快照写入 <code>data/archive/</code>，趋势页读取其中的阵容 / 装备 / 符文评级分布，并对比最近两份快照。S18 真实统计从 2026-11-12 起才有快照。</p></div>' +
+        '<div class="dc-chart-card"><div class="dc-chart-head"><b>快照与趋势</b><em>最多 50 份</em></div><p class="dc-prose">每次抓取后把精简快照写入 <code>data/archive/</code>，趋势页读取其中的阵容 / 装备 / 符文评级分布，并对比最近两份快照。S19 真实统计自 2026-12-25 起归档。</p></div>' +
         '<div class="dc-chart-card"><div class="dc-chart-head"><b>段位口径</b><em>筛选联动五张表</em></div><p class="dc-prose">段位切换会重新聚合阵容、棋子、装备、羁绊与符文；不同段位的样本量差异很大，低段位样本更多但波动也更小。</p></div>' +
         '<div class="dc-chart-card"><div class="dc-chart-head"><b>导出与复现</b><em>CSV / 筛选链接</em></div><p class="dc-prose">每个数据页可把当前筛选结果导出为带 BOM 的 CSV（Excel 直接打开不乱码）；「复制筛选链接」可复现同一组筛选条件。</p></div>' +
       '</div>' +
@@ -1301,7 +1305,7 @@ window.TFT = window.TFT || {};
 
   /* ==================== 渲染：装备评级 ==================== */
   function renderItems() {
-    const real = hasRealS18();
+    const real = hasRealStats();
     const all = real ? itemRowsReal() : itemRowsFromComps(S.tier);
     const q = S.q;
     const base = (all || []).filter(function (r) {
@@ -1366,7 +1370,7 @@ window.TFT = window.TFT || {};
         '<button type="button" class="btn btn-xs dc-reset" data-dc-act="reset">重置</button>' +
       '</div>' +
       kpis([
-        { v: list.length, k: '装备条目', s: real ? 'S18 真实统计' : '官方目录 + 阵容携带' },
+        { v: list.length, k: '装备条目', s: real ? setLabel() + ' 真实统计' : '官方目录 + 阵容携带' },
         { v: totalGames ? fnum(totalGames) : '—', k: '出场样本', s: totalGames ? '当前筛选合计' : '该赛季无对局统计' },
         { v: totalGames ? fp(top4W / totalGames) : '—', k: '加权前四率', s: '按出场数加权' },
         { v: real ? best : '—', k: 'S/A 评级', s: real ? '同类装备内分位' : '样本不足不评级' }
@@ -1376,14 +1380,14 @@ window.TFT = window.TFT || {};
         '<th>评级</th><th>装备</th><th class="num">出场</th><th class="num">前四</th><th class="num">登顶</th><th class="num">均名</th><th class="dc-col-opt">常见携带者</th><th class="dc-col-opt">配方</th>' +
       '</tr></thead><tbody>' + (rows || '<tr><td colspan="8"><div class="dc-empty">当前筛选下没有装备。</div></td></tr>') + '</tbody></table></div>' +
       note(real
-        ? '装备统计来自 OP.GG 中文站 S18（补丁 ' + esc((sd() && sd().patch) || '—') + '，全球 ' + esc((sd() && sd().tierScope) || 'ALL') + ' 段位）。评级在同类装备内按平均名次分位：S 前 12%、A 前 35%、B 前 65%、C 前 85%，其余 D；样本 <300 或同类不足 6 件不评级。'
+        ? '装备统计来自 OP.GG 中文站 ' + setLabel() + '（补丁 ' + esc((sd() && sd().patch) || '—') + '，全球 ' + esc((sd() && sd().tierScope) || 'ALL') + ' 段位）。评级在同类装备内按平均名次分位：S 前 12%、A 前 35%、B 前 65%、C 前 85%，其余 D；样本 <300 或同类不足 6 件不评级。'
         : '当前赛季没有官方装备对局统计，这里展示该赛季官方装备目录（成装 / 神器 / 纹章 / 光明装 / 组件 / 辅助）；有阵容携带记录的装备会额外聚合出场数据，均名来自携带该装备的阵容，不生成胜率评级。') +
     '</section>';
   }
 
   /* ==================== 渲染：强化符文梯度榜 ==================== */
   function renderAugments() {
-    const real = hasRealS18();
+    const real = hasRealStats();
     if (!real && S.augSort === 'grade') S.augSort = 'fit';
     const all = real ? augRowsReal() : augRowsLegacy(S.tier);
     const q = S.q;
@@ -1444,7 +1448,7 @@ window.TFT = window.TFT || {};
           return chip('ararity', r.key, r.label, S.augRarity === r.key);
         }).join('') + '</div>' +
         '<div class="dc-chips"><span class="dc-field-label">来源</span>' + [
-          { key: 'all', label: '全部' }, { key: 'new', label: (D.currentSlug || 's18').toUpperCase() + ' 新增' }, { key: 'legacy', label: '历史继承' }
+          { key: 'all', label: '全部' }, { key: 'new', label: (D.currentSlug || 's19').toUpperCase() + ' 新增' }, { key: 'legacy', label: '历史继承' }
         ].map(function (o) {
           return chip('aorigin', o.key, o.label, S.augOrigin === o.key);
         }).join('') + '</div>' +
@@ -1477,7 +1481,9 @@ window.TFT = window.TFT || {};
         '<th>' + (real ? '评级' : '适配分') + '</th><th>符文</th><th class="dc-col-rarity">稀有度</th><th class="dc-col-fit">适配羁绊</th><th class="dc-col-desc">描述</th>' +
       '</tr></thead><tbody>' + (rows || '<tr><td colspan="5"><div class="dc-empty">当前筛选下没有符文。</div></td></tr>') + '</tbody></table></div>' +
       note(real
-        ? '符文目录与描述来自 Riot 官方 CommunityDragon S18 全量目录（' + (all || []).length + ' 条），少量官方缺数值的描述回退到 OP.GG 文本；专家评级来自 OP.GG 专家榜（源版本 ' + esc((sd() && sd().augments && sd().augments.tierSourceVersion) || '—') + '，仅覆盖部分符文）。「适配羁绊」优先取官方关联羁绊，缺失时按描述文本匹配，仅用于筛选，不代表胜率。'
+        ? (D.currentSlug === 's19'
+          ? '符文目录与描述来自 OP.GG 中文站 S19（' + (all || []).length + ' 条），专家评级来自 OP.GG 专家榜（源版本 ' + esc((sd() && sd().augments && sd().augments.tierSourceVersion) || '—') + '，覆盖部分符文）。「适配羁绊」按描述文本匹配，仅用于筛选，不代表胜率。'
+          : '符文目录与描述来自 Riot 官方 CommunityDragon S18 全量目录（' + (all || []).length + ' 条），少量官方缺数值的描述回退到 OP.GG 文本；专家评级来自 OP.GG 专家榜（源版本 ' + esc((sd() && sd().augments && sd().augments.tierSourceVersion) || '—') + '，仅覆盖部分符文）。「适配羁绊」优先取官方关联羁绊，缺失时按描述文本匹配，仅用于筛选，不代表胜率。')
         : '当前赛季没有官方符文胜率数据。「适配分」= 符文关联羁绊在阵容中的覆盖度，仅用于站内排序，不是胜率或强度结论。') +
     '</section>';
   }
@@ -1531,7 +1537,7 @@ window.TFT = window.TFT || {};
   }
 
   function openItem(id) {
-    const real = hasRealS18();
+    const real = hasRealStats();
     const r = (real ? itemRowsReal() : itemRowsFromComps(S.tier)).filter(function (x) { return x.id === id; })[0];
     if (!r) return;
     const wearers = (r.wearers || []).slice(0, 10);
@@ -1550,7 +1556,7 @@ window.TFT = window.TFT || {};
       (r.recipeNames && r.recipeNames.length ? '<div class="dc-subhead">合成配方</div><div class="dc-recipe">' + r.recipeNames.map(function (n) { return chipTag(n); }).join('') + '</div>' : '') +
       '<div class="dc-subhead">常见携带者 · ' + wearers.length + '</div>' +
       '<div class="dc-table-wrap"><table class="dc-table"><thead><tr><th>棋子</th><th class="num">场次</th><th class="num">均名</th><th class="num">前四</th></tr></thead><tbody>' + (rows || '<tr><td colspan="4"><div class="dc-empty">暂无携带者数据</div></td></tr>') + '</tbody></table></div>' +
-      note(real ? '装备统计来自 OP.GG 中文站 S18（全球 ' + esc((sd() && sd().tierScope) || 'ALL') + ' 段位）；评级为同口径平均名次分位，样本 <300 不评级。' : '当前赛季无官方装备统计，装备条目来自官方目录；出场与携带者数据由站内阵容携带聚合，未携带时显示 0 / —。');
+      note(real ? '装备统计来自 OP.GG 中文站 ' + setLabel() + '（全球 ' + esc((sd() && sd().tierScope) || 'ALL') + ' 段位）；评级为同口径平均名次分位，样本 <300 不评级。' : '当前赛季无官方装备统计，装备条目来自官方目录；出场与携带者数据由站内阵容携带聚合，未携带时显示 0 / —。');
     TFT.UI.modal({ title: '装备详情 · ' + r.name, size: 'wide', body: html });
   }
 
@@ -1689,7 +1695,7 @@ window.TFT = window.TFT || {};
   }
 
   function openAugment(id) {
-    const real = hasRealS18();
+    const real = hasRealStats();
     const a = (real ? augRowsReal() : augRowsLegacy(S.tier)).filter(function (x) { return x.id === id; })[0];
     if (!a) return;
     const html =

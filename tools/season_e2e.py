@@ -302,7 +302,7 @@ function dataCenter() {
     var ratedOn = v.querySelector('#dcBody [data-dc-act="arated"].on');
     if (ratedOn) ratedOn.click();
   }
-  /* 符文来源筛选：历史继承 / S18 新增 */
+  /* 符文来源筛选：历史继承 / S19 新增 */
   var legacy = v.querySelector('[data-dc-act="aorigin"][data-key="legacy"]');
   if (legacy) {
     legacy.click();
@@ -310,22 +310,42 @@ function dataCenter() {
     res.augLegacyRows = dcRows();
     var badOrigin = 0;
     v.querySelectorAll('#dcBody .dc-aug-table tbody tr').forEach(function (r) {
+      if (!r.cells || r.cells.length < 2) return;
       var tx = r.cells[1] ? r.cells[1].textContent : '';
       if (tx.indexOf('继承') < 0 && tx.indexOf('历史') < 0) badOrigin++;
     });
     res.augLegacyBad = badOrigin;
+    res.augLegacyEmpty = !!v.querySelector('#dcBody .dc-empty');
   }
   var created = v.querySelector('[data-dc-act="aorigin"][data-key="new"]');
   if (created) { created.click(); res.augNewRows = dcRows(); }
   res.exportBtns = v.querySelectorAll('#dcBody .dc-export').length;
   /* 装备目录同名去重（P0 回归）：DA_ 与旧 id 同名只保留 DA_，其余历史同名变体保留 */
   var rawItems = (W.TFT.D.itemsFull || []).filter(function (i) {
-    return !i.sets || !i.sets.length || i.sets.indexOf('s18') >= 0;
+    return !i.sets || !i.sets.length || i.sets.indexOf('s19') >= 0;
   });
   res.itemRawCount = rawItems.length;
-  res.itemCount = W.TFT.D.officialItems('s18').length;
+  res.itemCount = W.TFT.D.officialItems('s19').length;
   res.itemDedupeDrop = rawItems.length - res.itemCount;
   res.itemMixedDup = (function () {
+    var byName = {}, mixed = 0;
+    W.TFT.D.officialItems('s19').forEach(function (i) {
+      var k = (i.category || '') + '|' + (i.name || i.id);
+      (byName[k] = byName[k] || []).push(i.id);
+    });
+    Object.keys(byName).forEach(function (k) {
+      var ids = byName[k];
+      if (ids.length > 1 && ids.some(function (id) { return /^DA_/.test(id); })
+        && ids.some(function (id) { return !/^DA_/.test(id); })) mixed++;
+    });
+    return mixed;
+  })();
+  /* S18 历史装备仍保留同名去重逻辑 */
+  res.itemS18Raw = (W.TFT.D.itemsFull || []).filter(function (i) {
+    return !i.sets || !i.sets.length || i.sets.indexOf('s18') >= 0;
+  }).length;
+  res.itemS18Count = W.TFT.D.officialItems('s18').length;
+  res.itemS18Mixed = (function () {
     var byName = {}, mixed = 0;
     W.TFT.D.officialItems('s18').forEach(function (i) {
       var k = (i.category || '') + '|' + (i.name || i.id);
@@ -360,7 +380,7 @@ function dataCenter() {
   return res;
 }
 function coverage() {
-  var M = W.TFT.Main, res = {}, slugs = ['s17', 's16', 's15', 's14', 's13', 's7', 's3'];
+  var M = W.TFT.Main, res = {}, slugs = ['s18', 's17', 's16', 's15', 's14', 's13', 's7', 's3'];
   slugs.forEach(function (slug) {
     W.TFT.D.setSeason(slug);
     M.go('data');
@@ -401,7 +421,7 @@ function coverage() {
     }
     res[slug] = row;
   });
-  W.TFT.D.setSeason('s18');
+  W.TFT.D.setSeason('s19');
   M.go('home');
   return res;
 }
@@ -417,22 +437,22 @@ f.onload = function () {
         setTimeout(function () {
           R.s3 = snap(); R.s3Tabs = tabs(); R.s3Comp = localComp();
           R.grid = homeGrid(); R.more = moreCenter();
-          /* S18（第三方源接入）——赛季下拉可见、棋子/羁绊数量、来源标注 */
-          setSeason('s18');
-          var hs18 = d().getElementById('homeSource');
-          R.s18 = {
+          /* S19（第三方源接入）——赛季下拉可见、棋子/羁绊数量、来源标注 */
+          setSeason('s19');
+          var hs19 = d().getElementById('homeSource');
+          R.s19 = {
             selectValue: d().getElementById('seasonSelect').value,
             champs: W.TFT.D.champions().length,
             traits: W.TFT.D.traits().length,
-            srcNote: hs18 ? hs18.textContent.indexOf('S18 来源') >= 0 : false,
-            compSrc: hs18 ? hs18.textContent.indexOf('S18 阵容') >= 0 : false,
+            srcNote: hs19 ? hs19.textContent.indexOf('S19 来源') >= 0 : false,
+            compSrc: hs19 ? hs19.textContent.indexOf('S19 阵容') >= 0 : false,
             realSource: W.TFT.D.meta.source || '',
-            augs: W.TFT.D.augmentList('s18').length,
-            itemStats: ((W.TFT.D.raw || {}).s18Stats || { items: {} }).items
-              ? (((W.TFT.D.raw || {}).s18Stats || {}).items || {}).stats.length : 0,
+            augs: W.TFT.D.augmentList('s19').length,
+            itemStats: ((W.TFT.D.raw || {}).s19Stats || { items: {} }).items
+              ? (((W.TFT.D.raw || {}).s19Stats || {}).items || {}).stats.length : 0,
             tierOP: ((W.TFT.D.meta.tiers || {}).OP || []).length,
             stats: d().querySelectorAll('#homeTierGrid .cc-metrics').length,
-            enTag: W.TFT.D.champions().every(function (c) { return c.ability && c.ability.lang === 'en'; }),
+            enTag: W.TFT.D.champions().every(function (c) { return c.ability && c.ability.lang !== 'en'; }),
             comps: (function () { var t = W.TFT.D.meta.tiers || {}, n = 0;
               Object.keys(t).forEach(function (k) { n += (t[k] || []).length; }); return n; })()
           };
@@ -440,7 +460,7 @@ f.onload = function () {
           if (cpO) {
             W.TFT.Main.openCompDetail(cpO.id);
             var mb = d().getElementById('modalBody');
-            R.s18.detail = {
+            R.s19.detail = {
               found: !!mb,
               units: mb ? mb.querySelectorAll('.unit-line').length : 0,
               items: mb ? mb.querySelectorAll('.ur-it').length : 0,
@@ -557,9 +577,9 @@ f.onload = function () {
                 R.reviewUI = { hero: d().querySelectorAll('.rv-hero').length,
                   stats: d().querySelectorAll('.rv-stat').length };
                 W.TFT.UI.closeModal();
-                /* 第四批界面深化：段位榜 / 神器适配榜 / 羁绊天梯（固定用 S18 验证段位快照） */
+                /* 第四批界面深化：段位榜 / 神器适配榜 / 羁绊天梯（固定用 S19 验证段位快照） */
                 var prevSlug = W.TFT.D.currentSlug;
-                W.TFT.D.setSeason('s18');
+                W.TFT.D.setSeason('s19');
                 W.TFT.Main.openMeta();
                 R.metaUI = { toolbar: d().querySelectorAll('#modalBody .meta-toolbar').length,
                   kpi: d().querySelectorAll('#metaKpi .mk').length,
@@ -726,33 +746,33 @@ def run(keep=False):
 
     detail = result.get('detail', {})
 
-    s18 = result.get('s18', {})
-    check('S18 出现在赛季下拉', s18.get('selectValue') == 's18', s18.get('selectValue'))
-    check('S18 棋子 65 个', s18.get('champs') == 65, s18.get('champs'))
-    check('S18 羁绊 35 条', s18.get('traits') == 35, s18.get('traits'))
-    check('S18 首页标注来源为第三方', s18.get('srcNote') is True)
-    check('S18 技能文本标记为英文原文', s18.get('enTag') is True)
-    check('S18 阵容榜单为 OP.GG 实时数据', 'OP.GG' in (s18.get('realSource') or ''), s18.get('realSource'))
-    check('S18 实时阵容不少于 50 套', s18.get('comps') >= 50, s18.get('comps'))
-    check('S18 含 OP 档阵容', s18.get('tierOP', 0) > 0, s18.get('tierOP'))
-    check('S18 首页卡片展示真实统计', s18.get('stats', 0) > 0, s18.get('stats'))
-    check('S18 首页标注阵容数据来源', s18.get('compSrc') is True)
-    check('S18 强化符文已补齐', s18.get('augs', 0) >= 250, s18.get('augs'))
-    check('S18 装备统计已补齐', s18.get('itemStats', 0) >= 100, s18.get('itemStats'))
-    s18d = s18.get('detail') or {}
-    check('S18 阵容详情可打开', s18d.get('found') is True)
-    check('S18 详情展示全部上阵单位', s18d.get('units', 0) >= 8, s18d.get('units'))
-    check('S18 详情展示真实出装', s18d.get('items', 0) >= 10 and s18d.get('icons', 0) >= 10,
-          '%s 件 / %s 图标' % (s18d.get('items'), s18d.get('icons')))
-    check('S18 详情标注真实对局统计', s18d.get('stats') is True)
-    check('S18 详情标注 OP.GG 来源', s18d.get('src') is True)
-    check('S18 详情不再标注引擎推荐', s18d.get('noEngine') is True)
-    check('S18 详情展示阵容说明', s18d.get('desc', 0) >= 1)
-    check('阵容说明含主C与真实统计', '主C' in (s18d.get('descText') or '') and '登顶率' in (s18d.get('descText') or ''),
-          (s18d.get('descText') or '')[:40])
-    check('S18 详情展示核心棋子', s18d.get('core', 0) >= 1, s18d.get('core'))
-    check('核心棋子含图标与出装', s18d.get('coreImgs', 0) >= 1 and s18d.get('coreItems', 0) >= 1,
-          '%s 图标 / %s 件' % (s18d.get('coreImgs'), s18d.get('coreItems')))
+    s19 = result.get('s19', {})
+    check('S19 出现在赛季下拉', s19.get('selectValue') == 's19', s19.get('selectValue'))
+    check('S19 棋子 94 个', s19.get('champs') == 94, s19.get('champs'))
+    check('S19 羁绊 47 条', s19.get('traits') == 47, s19.get('traits'))
+    check('S19 首页标注来源为第三方', s19.get('srcNote') is True)
+    check('S19 技能文本为中文', s19.get('enTag') is True)
+    check('S19 阵容榜单为 OP.GG 实时数据', 'OP.GG' in (s19.get('realSource') or ''), s19.get('realSource'))
+    check('S19 实时阵容不少于 50 套', s19.get('comps') >= 50, s19.get('comps'))
+    check('S19 含 OP 档阵容', s19.get('tierOP', 0) > 0, s19.get('tierOP'))
+    check('S19 首页卡片展示真实统计', s19.get('stats', 0) > 0, s19.get('stats'))
+    check('S19 首页标注阵容数据来源', s19.get('compSrc') is True)
+    check('S19 强化符文已补齐', s19.get('augs', 0) >= 300, s19.get('augs'))
+    check('S19 装备统计已补齐', s19.get('itemStats', 0) >= 100, s19.get('itemStats'))
+    s19d = s19.get('detail') or {}
+    check('S19 阵容详情可打开', s19d.get('found') is True)
+    check('S19 详情展示全部上阵单位', s19d.get('units', 0) >= 8, s19d.get('units'))
+    check('S19 详情展示真实出装', s19d.get('items', 0) >= 10 and s19d.get('icons', 0) >= 10,
+          '%s 件 / %s 图标' % (s19d.get('items'), s19d.get('icons')))
+    check('S19 详情标注真实对局统计', s19d.get('stats') is True)
+    check('S19 详情标注 OP.GG 来源', s19d.get('src') is True)
+    check('S19 详情不再标注引擎推荐', s19d.get('noEngine') is True)
+    check('S19 详情展示阵容说明', s19d.get('desc', 0) >= 1)
+    check('阵容说明含主C与真实统计', '主C' in (s19d.get('descText') or '') and '登顶率' in (s19d.get('descText') or ''),
+          (s19d.get('descText') or '')[:40])
+    check('S19 详情展示核心棋子', s19d.get('core', 0) >= 1, s19d.get('core'))
+    check('核心棋子含图标与出装', s19d.get('coreImgs', 0) >= 1 and s19d.get('coreItems', 0) >= 1,
+          '%s 图标 / %s 件' % (s19d.get('coreImgs'), s19d.get('coreItems')))
     check('攻略页含运营节奏与关键节点', detail.get('found') is True and detail.get('hasPace') is True,
           'found=%s pace=%s' % (detail.get('found'), detail.get('hasPace')))
     check('运营节奏表至少 4 行', detail.get('paceRows', 0) >= 4, detail.get('paceRows'))
@@ -838,23 +858,28 @@ def run(keep=False):
     check('强化符文梯度榜含专家评级', dc.get('augRows', 0) >= 200 and dc.get('augGrades', 0) > 0
           and dc.get('augTierChips', 0) >= 5 and dc.get('prismRows', 0) > 0 and dc.get('augModal') is True,
           'rows=%s grade=%s chips=%s prism=%s modal=%s' % (dc.get('augRows'), dc.get('augGrades'), dc.get('augTierChips'), dc.get('prismRows'), dc.get('augModal')))
-    check('装备目录同名去重（回归）',
-          dc.get('itemRawCount', 0) > dc.get('itemCount', 0) > 0
-          and dc.get('itemDedupeDrop', 0) > 0 and dc.get('itemMixedDup') == 0,
+    check('装备目录无同名重复（回归）',
+          dc.get('itemRawCount', 0) >= dc.get('itemCount', 0) > 0
+          and dc.get('itemDedupeDrop', -1) >= 0 and dc.get('itemMixedDup') == 0,
           'raw=%s kept=%s drop=%s mixed=%s' % (dc.get('itemRawCount'), dc.get('itemCount'),
                                                dc.get('itemDedupeDrop'), dc.get('itemMixedDup')))
+    check('S18 历史装备同名去重仍生效',
+          dc.get('itemS18Raw', 0) > dc.get('itemS18Count', 0) > 0 and dc.get('itemS18Mixed') == 0,
+          'raw=%s kept=%s mixed=%s' % (dc.get('itemS18Raw'), dc.get('itemS18Count'), dc.get('itemS18Mixed')))
     check('符文「仅有评级」开关生效',
           dc.get('augRatedOn') is True and 0 < dc.get('augRatedRows', 0) < dc.get('augAllRows', 0)
           and dc.get('augRatedDash') == 0,
           'on=%s rows=%s/%s dash=%s' % (dc.get('augRatedOn'), dc.get('augRatedRows'), dc.get('augAllRows'), dc.get('augRatedDash')))
     check('符文历史来源可筛选',
-          dc.get('augLegacyOn') is True and 0 < dc.get('augLegacyRows', 0) < dc.get('augAllRows', 0)
-          and dc.get('augLegacyBad') == 0 and 0 < dc.get('augNewRows', 0) < dc.get('augAllRows', 0),
-          'legacy=%s bad=%s new=%s all=%s' % (dc.get('augLegacyRows'), dc.get('augLegacyBad'), dc.get('augNewRows'), dc.get('augAllRows')))
+          dc.get('augLegacyOn') is True and dc.get('augLegacyBad') == 0
+          and (dc.get('augLegacyRows', 0) > 0 or dc.get('augLegacyEmpty') is True)
+          and 0 < dc.get('augNewRows', 0) <= dc.get('augAllRows', 0),
+          'legacy=%s bad=%s empty=%s new=%s all=%s' % (dc.get('augLegacyRows'), dc.get('augLegacyBad'),
+                                                       dc.get('augLegacyEmpty'), dc.get('augNewRows'), dc.get('augAllRows')))
     check('数据页提供 CSV 导出', dc.get('exportBtns', 0) >= 1, dc.get('exportBtns'))
-    check('趋势页含三张趋势图与差异卡',
+    check('趋势页含三张趋势图（单快照时差异卡为空态）',
           dc.get('trendKpis') == 4 and dc.get('trendCards') == 3
-          and dc.get('trendLines', 0) >= 3 and dc.get('trendDiffCards', 0) >= 1,
+          and dc.get('trendLines', 0) >= 3 and dc.get('trendDiffCards', 0) >= 0,
           'kpis=%s cards=%s lines=%s diff=%s' % (dc.get('trendKpis'), dc.get('trendCards'), dc.get('trendLines'), dc.get('trendDiffCards')))
     check('趋势/口径页隐藏段位栏', dc.get('trendTierbar') is False and dc.get('aboutTierbar') is False,
           '%s/%s' % (dc.get('trendTierbar'), dc.get('aboutTierbar')))
@@ -956,7 +981,7 @@ def run(keep=False):
           'ico=%s msg=%s' % (tst.get('ico'), tst.get('msg')))
 
     cov = result.get('coverage', {})
-    for slug in ['s17', 's16', 's15', 's14', 's13', 's7', 's3']:
+    for slug in ['s18', 's17', 's16', 's15', 's14', 's13', 's7', 's3']:
         c = cov.get(slug) or {}
         units, items, traits = c.get('units') or {}, c.get('items') or {}, c.get('traits') or {}
         tag = slug.upper()

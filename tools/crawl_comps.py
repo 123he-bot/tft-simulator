@@ -491,6 +491,21 @@ def main():
             'comps': out_comps,
         },
     }
+    # 只刷新 S18 归档：保留 S19 及后续赛季分组，避免手动运行覆盖新赛季
+    old = {}
+    op = os.path.join(DATA, 'comps.json')
+    if os.path.exists(op):
+        try:
+            old = json.load(open(op, encoding='utf-8'))
+        except Exception:
+            old = {}
+    for k, v in (old or {}).items():
+        if re.match(r'^s(1[9]|[2-9]\d)$', k) and k not in payload:
+            payload[k] = v
+    merged_catalog = {x.get('id'): x for x in (old.get('itemCatalog') or []) if x.get('id')}
+    for x in catalog:
+        merged_catalog[x.get('id')] = x
+    payload['itemCatalog'] = sorted(merged_catalog.values(), key=lambda x: x.get('name') or '')
     with open(os.path.join(DATA, 'comps.json'), 'w', encoding='utf-8') as f:
         json.dump(payload, f, ensure_ascii=False, indent=1)
     print('已写入 data/comps.json：%d 套阵容 / %d 件装备' % (len(out_comps), len(catalog)))

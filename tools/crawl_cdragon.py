@@ -568,8 +568,11 @@ def rebuild_bundle(augments, items):
     bundle['source'] = load('source.json')
     if os.path.exists(os.path.join(DATA, 'comps.json')):
         bundle['comps'] = load('comps.json')
-    if os.path.exists(os.path.join(DATA, 's18_stats.json')):
-        bundle['s18Stats'] = load('s18_stats.json')
+    # 各赛季第三方统计（s18_stats.json / s19_stats.json ...）统一以 sNStats 注入
+    for fn in sorted(os.listdir(DATA)):
+        m = re.match(r'^(s\d+)_stats\.json$', fn)
+        if m:
+            bundle[m.group(1) + 'Stats'] = load(fn)
     if os.path.exists(os.path.join(DATA, 'trend.json')):
         bundle['trend'] = load('trend.json')
 
@@ -622,7 +625,10 @@ def archive_snapshot():
             continue
         slim[k] = bundle[k]
     slim['__archivedAt'] = stamp
-    slim['__patch'] = (bundle.get('meta') or {}).get('updatedAt') or ''
+    # 补丁号优先取当前赛季第三方统计（S19/S18），回退到 MetaTFT 归档
+    cur_stats = bundle.get('s19Stats') or bundle.get('s18Stats') or {}
+    cur_comps = ((bundle.get('comps') or {}).get('s19') or {})
+    slim['__patch'] = cur_stats.get('patch') or cur_comps.get('patch') or (bundle.get('meta') or {}).get('updatedAt') or ''
     slim['__source'] = (bundle.get('source') or {}).get('fetchedAt') or ''
     with open(out, 'w', encoding='utf-8') as f:
         json.dump(slim, f, ensure_ascii=False, separators=(',', ':'))
@@ -657,6 +663,27 @@ def main():
 
     augments, items, _ = build(zh, en, refresh)
 
+    # 官方旧版 JSON 尚未收录 S19：保留第三方抓取写入的 S19 目录，避免每日任务互相覆盖
+    def keep_third_party(name, arr):
+        p = os.path.join(DATA, name)
+        if not os.path.exists(p):
+            return
+        try:
+            old = json.load(open(p, encoding='utf-8'))
+        except Exception:
+            return
+        have = {(x.get('id'), tuple(sorted(x.get('sets') or []))) for x in arr}
+        for x in old:
+            if 's19' not in (x.get('sets') or []):
+                continue
+            key = (x.get('id'), tuple(sorted(x.get('sets') or [])))
+            if key not in have:
+                arr.append(x)
+                have.add(key)
+
+    keep_third_party('augments.full.json', augments)
+    keep_third_party('items.full.json', items)
+
     per_set_aug, per_set_item = {}, {}
     for a in augments:
         for s in a.get('sets', []):
@@ -683,6 +710,13 @@ def main():
             prev = json.load(open(sp, encoding='utf-8'))
             if prev.get('extraSource'):
                 source['extraSource'] = prev['extraSource']
+            # 保留第三方赛季（S19）的条目计数
+            for s, cnt in (prev.get('perSet') or {}).items():
+                if s not in source['perSet']:
+                    source['perSet'][s] = cnt
+                    if s not in source['sets']:
+                        source['sets'].append(s)
+            source['sets'].sort(key=lambda x: int(re.match(r'^s(\d+)$', x).group(1)) if re.match(r'^s(\d+)$', x) else 0)
         except Exception:
             pass
     localize_assets(augments, items)

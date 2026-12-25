@@ -3,7 +3,7 @@
 """build_trend.py —— 从 data/archive 快照生成 data/trend.json。
 
 用途：
-  - 多日趋势：每个快照一份 S18 阵容 / 装备 / 符文评级分布；
+  - 多日趋势：每个快照一份 S19 阵容 / 装备 / 符文评级分布；
   - 版本差异：最近两份快照的阵容档位、装备评级、符文评级变化。
 
 用法：
@@ -23,6 +23,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'data')
 ARC = os.path.join(DATA, 'archive')
 OUT = os.path.join(DATA, 'trend.json')
+SEASON = 's19'
 
 
 def load(p):
@@ -37,9 +38,14 @@ def snapshots():
     out = []
     for p in files:
         try:
-            out.append((os.path.basename(p), load(p)))
+            d = load(p)
         except Exception as e:
             print('跳过损坏快照', os.path.basename(p), e)
+            continue
+        # 只统计含当前赛季数据的快照，避免把上一赛季归档混进 S19 趋势
+        if not ((d.get('comps') or {}).get(SEASON) or d.get(SEASON + 'Stats')):
+            continue
+        out.append((os.path.basename(p), d))
     return out
 
 
@@ -49,7 +55,7 @@ def grade_items(d):
     样本 >=300 且同类 >=6 件才评级：S 前 12% / A 12-35% / B 35-65% / C 65-85% / D 后 15%。
     返回 {id: {name, category, grade, avgPlace, total}}。
     """
-    st = d.get('s18Stats') or {}
+    st = d.get(SEASON + 'Stats') or {}
     items = st.get('items') or {}
     cat = {c.get('id'): c for c in (items.get('catalog') or [])}
     rows = []
@@ -80,7 +86,7 @@ def grade_items(d):
 
 def aug_map(d):
     """OP.GG 专家评级：{id: {name, grade}}，未评级不收录。"""
-    st = d.get('s18Stats') or {}
+    st = d.get(SEASON + 'Stats') or {}
     out = {}
     for e in ((st.get('augments') or {}).get('items') or []):
         if e.get('id') and e.get('opTier'):
@@ -89,10 +95,10 @@ def aug_map(d):
 
 
 def comp_map(d):
-    """S18 真实阵容：{id: {name, tier}}。"""
-    s18 = ((d.get('comps') or {}).get('s18')) or {}
+    """S19 真实阵容：{id: {name, tier}}。"""
+    season = ((d.get('comps') or {}).get(SEASON)) or {}
     out = {}
-    for c in (s18.get('comps') or []):
+    for c in (season.get('comps') or []):
         if c.get('id') and c.get('tier'):
             out[c['id']] = {'name': c.get('name') or c['id'], 'tier': c['tier']}
     return out
@@ -188,7 +194,7 @@ def main():
         'snapshots': points,
         'diff': diff,
         'note': '快照来自每次数据抓取后归档的 data/archive/snapshot_*.json，最多保留 50 份；'
-                'S18 真实统计自 2026-11-12 起才有快照，之后每日自动累积。',
+                '只统计含 S19 数据的快照，S18 及更早归档不混入 S19 趋势。',
     }
     with open(OUT, 'w', encoding='utf-8') as f:
         json.dump(payload, f, ensure_ascii=False, separators=(',', ':'))

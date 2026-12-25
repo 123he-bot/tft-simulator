@@ -23,13 +23,13 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Crawl OP.GG comps
+      - name: Crawl S19 comps
         continue-on-error: true
-        run: python tools/crawl_comps.py
+        run: python tools/crawl_set19.py --comps-only
 
-      - name: Crawl S18 augment stats
+      - name: Crawl S19 augment / item stats
         continue-on-error: true
-        run: python tools/crawl_set18.py --stats-only
+        run: python tools/crawl_set19.py --stats-only
 
       - name: Crawl official data
         run: python tools/crawl_cdragon.py --refresh

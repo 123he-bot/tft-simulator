@@ -30,7 +30,7 @@ window.TFT = window.TFT || {};
     te: { trait: '', must: '', emblem: '', results: [] }
   };
 
-  const uiState = { season: 's18', patch: '18.6' };
+  const uiState = { season: 's19', patch: '19.2b' };
 
   /* ==================== 小工具 ==================== */
   function pool() { return U.poolStatus(); }
@@ -2934,29 +2934,39 @@ window.TFT = window.TFT || {};
 
     /* —— 数据来源与口径 —— */
     const src = D.sourceInfo() || {};
-    const srcUrls = (src.sourceUrls || []).map(function (u) {
+    const curSlug = D.currentSlug || '';
+    const srcSet = curSlug.toUpperCase();
+    const extra = (src.extraSource || {})[srcSet];
+    const curComps = (D.compData && D.compData[curSlug]) || null;
+    const linkList = extra
+      ? [extra.url, (extra.sourceUrls || []), (curComps && curComps.sourceUrl) || ''].flat().filter(Boolean)
+      : (src.sourceUrls || []);
+    const srcUrls = linkList.map(function (u) {
       return '<a href="' + U.esc(u) + '" target="_blank" rel="noopener">' + U.esc(String(u).replace(/^https?:\/\//, '').slice(0, 46)) + '</a>';
     }).join(' · ');
     const hs = $('#homeSource');
+    const seasonFetched = (curComps && curComps.fetchedAt) || (extra && extra.fetchedAt) || src.fetchedAt || ov.fetchedAt;
     if (hs) hs.innerHTML =
-      '<div class="kv"><span class="k">数据来源</span><span class="v">' + U.esc(src.source || 'Riot CommunityDragon') + '</span></div>' +
-      '<div class="kv"><span class="k">抓取时间</span><span class="v">' + U.esc(src.fetchedAt || ov.fetchedAt || '—') + ' <span class="dim">' + U.esc(agoFromDate(src.fetchedAt || ov.fetchedAt)) + '</span></span></div>' +
+      '<div class="kv"><span class="k">数据来源</span><span class="v">' + U.esc((extra && extra.source) || src.source || 'Riot CommunityDragon') + '</span></div>' +
+      '<div class="kv"><span class="k">抓取时间</span><span class="v">' + U.esc(seasonFetched || '—') + ' <span class="dim">' + U.esc(agoFromDate(seasonFetched)) + '</span></span></div>' +
       '<div class="kv"><span class="k">条目统计</span><span class="v">海克斯 ' + U.esc(String(ov.augments)) + ' · 装备 ' + U.esc(String(ov.items)) + ' · 赛季 ' + U.esc(String(ov.seasons)) + '</span></div>' +
       (srcUrls ? '<div class="kv"><span class="k">原始链接</span><span class="v">' + srcUrls + '</span></div>' : '') +
-      (src.extraSource && src.extraSource.S18 ?
-        '<div class="kv"><span class="k">S18 来源</span><span class="v">' + U.esc(src.extraSource.S18.source) +
-        ' · 技能文本为英文原文</span></div>' : '') +
-      (D.compData && D.compData.s18 ?
-        '<div class="kv"><span class="k">S18 阵容</span><span class="v">' +
-        '<a href="' + U.esc(D.compData.s18.sourceUrl || D.compData.sourceUrl || '') + '" target="_blank" rel="noopener">' +
-        U.esc(D.compData.s18.source || D.compData.source || 'OP.GG 实时阵容榜') + '</a> · ' +
-        (D.compData.s18.comps || []).length + ' 套 · 补丁 ' + U.esc(D.compData.s18.patch || '') +
-        (D.compData.s18.fetchedAt ? ' · 抓取 ' + U.esc(D.compData.s18.fetchedAt) + ' ' + U.esc(agoFromDate(D.compData.s18.fetchedAt)) : '') +
+      (extra ?
+        '<div class="kv"><span class="k">' + U.esc(srcSet) + ' 来源</span><span class="v">' + U.esc(extra.source) +
+        ' · ' + (curSlug === 's18' ? '技能文本为英文原文' : '技能与描述为中文') + '</span></div>' : '') +
+      (curComps ?
+        '<div class="kv"><span class="k">' + U.esc(srcSet) + ' 阵容</span><span class="v">' +
+        '<a href="' + U.esc(curComps.sourceUrl || D.compData.sourceUrl || '') + '" target="_blank" rel="noopener">' +
+        U.esc(curComps.source || D.compData.source || 'OP.GG 实时阵容榜') + '</a> · ' +
+        (curComps.comps || []).length + ' 套 · 补丁 ' + U.esc(curComps.patch || '') +
+        (curComps.fetchedAt ? ' · 抓取 ' + U.esc(curComps.fetchedAt) + ' ' + U.esc(agoFromDate(curComps.fetchedAt)) : '') +
         ' · 真实对局采样（出装 / 站位 / 胜率均为原始数据）</span></div>' : '') +
       '<div class="kv"><span class="k">自动更新</span><span class="v">GitHub Actions · 每日 09:30（北京时间）· 有变化才提交</span></div>' +
       '<p class="home-source-note">说明：' + U.esc((D.meta && D.meta.note) || '本站仅统计与展示数据源中真实存在的字段。') +
       (metaReal
-        ? ' 当前赛季阵容的平均名次 / 胜率 / 前四率 / 选取率均来自 OP.GG 实时对局采样，本站未做推断或补全；历史赛季无在线阵容数据源，仍标注为本地规则推断。'
+        ? (curSlug === 's18'
+          ? ' S18 为历史归档：阵容与装备数据停留在 2026-11-05 抓取的 18.5 补丁，不再随每日任务刷新，站内不做回溯补全。'
+          : ' 当前赛季阵容的平均名次 / 胜率 / 前四率 / 选取率均来自 OP.GG 实时对局采样，本站未做推断或补全；S18 及更早赛季为历史归档，无在线阵容的阶段仍标注为本地规则推断。')
         : ' 所有「强度」为基于真实对线数据推导的相对分层，非官方胜率；概率由本地规则引擎按公开概率表计算，未使用任何真实对局遥测。') + '</p>';
   };
 

@@ -24,7 +24,7 @@ window.TFT = window.TFT || {};
     .filter(k => /^s\d+$/.test(k) && RAW[k] && (RAW[k].champions || []).length)
     .sort((a, b) => Number(b.slice(1)) - Number(a.slice(1)));
   if (!D.SEASON_ORDER.length) D.SEASON_ORDER = ['s17', 's16', 's15', 's14', 's13', 's7', 's3'];
-  D.SEASON_LABEL = { s18: 'S18 当前赛季', s17: 'S17', s16: 'S16', s15: 'S15', s14: 'S14', s13: 'S13', s7: 'S7', s3: 'S3' };
+  D.SEASON_LABEL = { s19: 'S19 当前赛季', s18: 'S18', s17: 'S17', s16: 'S16', s15: 'S15', s14: 'S14', s13: 'S13', s7: 'S7', s3: 'S3' };
   D.PATCHES = ['14.18', '14.17', '14.16', '14.15', '14.14', '14.13'];
   /* 补丁号只对数据源覆盖的赛季有意义（目前仅 S17 有 MetaTFT 补丁口径） */
   D.patchesForSeason = function (slug) {

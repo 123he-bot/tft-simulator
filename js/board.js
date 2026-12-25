@@ -23,8 +23,8 @@ window.TFT = window.TFT || {};
 
   const state = TFT.state = {
     version: TFT.APP_VERSION,
-    season: 's18',
-    patch: '18.6',
+    season: 's19',
+    patch: '19.2b',
     board: {},          // "r-c" -> unit（仅我方半场 r>=4）
     bench: [null, null, null, null, null],
     augments: [],       // augment id 数组（最多 3）

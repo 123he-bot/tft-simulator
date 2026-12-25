@@ -1,0 +1,16 @@
+{
+ "generatedAt": "2026-12-25 17:39:42",
+ "sources": [
+  {
+   "url": "https://op.gg/zh-cn/tft/meta-trends/champion",
+   "note": "OP.GG 中文站内嵌 RSC 数据（原始来源为 Riot 游戏文件）"
+  }
+ ],
+ "champions": 94,
+ "traits": 47,
+ "caveats": [
+  "官方 CommunityDragon cdragon/tft JSON 尚未收录 Set19，棋子与羁绊来自 OP.GG 中文站",
+  "同名多形态棋子（K/DA、真实伤害、五杀乐队等）按游戏内独立单位分别保留",
+  "羁绊断点与配色取自 OP.GG 的 styleLevels，不用旧赛季规则推断"
+ ]
+}
