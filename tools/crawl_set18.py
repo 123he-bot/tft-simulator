@@ -21,8 +21,8 @@ DATA = os.path.join(ROOT, 'data')
 ASSETS = os.path.join(ROOT, 'assets', 'icons')
 CACHE = os.path.join(ROOT, '.cache')
 URL = 'https://op.gg/zh-cn/tft/meta-trends/champion?version=18.5'
-AUG_URL = 'https://op.gg/zh-cn/tft/meta-trends/augments'
-ITEM_URL = 'https://op.gg/zh-cn/tft/meta-trends/item'
+AUG_URL = 'https://op.gg/zh-cn/tft/meta-trends/augments?version=18.5'
+ITEM_URL = 'https://op.gg/zh-cn/tft/meta-trends/item?version=18.5'
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126 Safari/537.36'}
 RARITY_CN = {'silver': '银', 'gold': '金', 'prismatic': '棱彩'}
 CAT_MAP = {'core': 'completed', 'radiant': 'radiant', 'artifact': 'artifact',
