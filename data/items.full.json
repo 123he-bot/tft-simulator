@@ -28239,6 +28239,492 @@
   ]
  },
  {
+  "id": "DA_Arcanist19_Emblem",
+  "name": "法师纹章",
+  "en": null,
+  "category": "emblem",
+  "composition": [
+   "DA_Component_FryingPan",
+   "DA_Component_NeedlesslyLargeRod"
+  ],
+  "compositionNames": [
+   "金锅锅",
+   "无用大棒"
+  ],
+  "desc": "携带者获得【法师】羁绊。\n\n在击杀时获得10法力值。",
+  "icon": "assets/icons/s19_item_DA_Arcanist19_Emblem.svg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Artifact_CappaJuice",
+  "name": "帽子饮品",
+  "en": null,
+  "category": "artifact",
+  "composition": [],
+  "compositionNames": [],
+  "desc": "携带者在每次参与击杀后戴上1顶帽子。携带者从每顶帽子中获得1%物理加成和法术加成。阵亡时，失去20%总帽子数。\n\n当前帽子数：?",
+  "icon": "assets/icons/s19_item_DA_Artifact_CappaJuice.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Artifact_DeathsDefiance",
+  "name": "死亡蔑视",
+  "en": null,
+  "category": "artifact",
+  "composition": [],
+  "compositionNames": [],
+  "desc": "携带者受到伤害的50%会转而在4秒内作为非致命伤害逐渐承受。\n\n唯一 - 每个弈子仅可装备1件",
+  "icon": "assets/icons/s19_item_DA_Artifact_DeathsDefiance.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Bodyguard19_Emblem",
+  "name": "护卫纹章",
+  "en": null,
+  "category": "emblem",
+  "composition": [
+   "DA_Component_FryingPan",
+   "DA_Component_ChainVest"
+  ],
+  "compositionNames": [
+   "金锅锅",
+   "锁子甲"
+  ],
+  "desc": "携带者获得【护卫】羁绊。\n\n获得相当于20%总护甲的物理加成和相当于20%总魔法抗性的法术加成。",
+  "icon": "assets/icons/s19_item_DA_Bodyguard19_Emblem.svg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_ChaliceOfPower",
+  "name": "能量圣杯",
+  "en": null,
+  "category": "support",
+  "composition": [],
+  "compositionNames": [],
+  "desc": "提供25%法术加成和1法力回复给携带者和同一排2格内的友军。",
+  "icon": "assets/icons/s19_item_DA_ChaliceOfPower.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Choreographer19_Emblem",
+  "name": "编舞师纹章",
+  "en": null,
+  "category": "emblem",
+  "composition": [],
+  "compositionNames": [],
+  "desc": "携带者获得【编舞师】羁绊，并根据其位于前2排还是后2排获得额外加成。\n\n前排：提升25%治疗量和护盾值。\n\n后排：20%攻击速度和额外移动速度。\n\n难以捉摸 - 无法被打造。",
+  "icon": "assets/icons/s19_item_DA_Choreographer19_Emblem.svg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_DemonVision19_Emblem",
+  "name": "摇滚恶魔纹章",
+  "en": null,
+  "category": "emblem",
+  "composition": [
+   "DA_Component_Spatula",
+   "DA_Component_SparringGloves"
+  ],
+  "compositionNames": [
+   "金铲铲",
+   "拳套"
+  ],
+  "desc": "携带者获得【摇滚恶魔】羁绊。",
+  "icon": "assets/icons/s19_item_DA_DemonVision19_Emblem.svg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Frontman19_Emblem",
+  "name": "主唱纹章",
+  "en": null,
+  "category": "emblem",
+  "composition": [
+   "DA_Component_FryingPan",
+   "DA_Component_GiantsBelt"
+  ],
+  "compositionNames": [
+   "金锅锅",
+   "巨人腰带"
+  ],
+  "desc": "携带者获得【主唱】羁绊。\n\n每过5秒，携带者的下次攻击会造成相当于其12%最大生命值的魔法伤害。",
+  "icon": "assets/icons/s19_item_DA_Frontman19_Emblem.svg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_GlitterBomb19_Emblem",
+  "name": "高能流行纹章",
+  "en": null,
+  "category": "emblem",
+  "composition": [],
+  "compositionNames": [],
+  "desc": "携带者获得【高能流行】羁绊。\n\n难以捉摸 - 无法被打造。",
+  "icon": "assets/icons/s19_item_DA_GlitterBomb19_Emblem.svg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Heartsteel19_Emblem",
+  "name": "心之钢纹章",
+  "en": null,
+  "category": "emblem",
+  "composition": [
+   "DA_Component_Spatula",
+   "DA_Component_ChainVest"
+  ],
+  "compositionNames": [
+   "金铲铲",
+   "锁子甲"
+  ],
+  "desc": "携带者获得【心之钢】羁绊。\n\n【本命】效果：获得每种【心之钢】加成的125%。",
+  "icon": "assets/icons/s19_item_DA_Heartsteel19_Emblem.svg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Heavenscale19_DangerousItem",
+  "name": "异兽绘卷",
+  "en": null,
+  "category": "synergy",
+  "composition": [],
+  "compositionNames": [],
+  "desc": "立刻获得相当于你20%玩家生命值的经验值(??经验值)。吞噬万曲之兽对你虎视眈眈，这份威压将笼罩至游戏结束。如果你连续输掉2场玩家对战，异兽会将你吞噬！\n\n当你赢得玩家对战时，获得4经验值，若你已到达10级则获得200经验值。通过获得999经验值到达11级后，你将开悟异兽，并羽化登仙。\n\n只能由【国风】弈子携带该装备。",
+  "icon": "assets/icons/s19_item_DA_Heavenscale19_DangerousItem.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Heavenscale19_HeavenlyPrayer",
+  "name": "天祈绘卷",
+  "en": null,
+  "category": "synergy",
+  "composition": [],
+  "compositionNames": [],
+  "desc": "每回合：配备1件随机推荐装备。\n\n只能由【国风】弈子携带该装备。",
+  "icon": "assets/icons/s19_item_DA_Heavenscale19_HeavenlyPrayer.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Hitmaker19_Emblem",
+  "name": "音乐制作人纹章",
+  "en": null,
+  "category": "emblem",
+  "composition": [
+   "DA_Component_FryingPan",
+   "DA_Component_BFSword"
+  ],
+  "compositionNames": [
+   "金锅锅",
+   "暴风大剑"
+  ],
+  "desc": "携带者获得【音乐制作人】羁绊。\n\n变为1个额外的【金曲制作人】。",
+  "icon": "assets/icons/s19_item_DA_Hitmaker19_Emblem.svg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_IllBeats19_Emblem",
+  "name": "大触打击乐纹章",
+  "en": null,
+  "category": "emblem",
+  "composition": [
+   "DA_Component_Spatula",
+   "DA_Component_GiantsBelt"
+  ],
+  "compositionNames": [
+   "金铲铲",
+   "巨人腰带"
+  ],
+  "desc": "携带者获得【大触打击乐】羁绊。",
+  "icon": "assets/icons/s19_item_DA_IllBeats19_Emblem.svg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_IonicSpark19_Emblem",
+  "name": "离子火花纹章",
+  "en": null,
+  "category": "emblem",
+  "composition": [
+   "DA_Component_Spatula",
+   "DA_Component_NegatronCloak"
+  ],
+  "compositionNames": [
+   "金铲铲",
+   "负极斗篷"
+  ],
+  "desc": "携带者获得【离子火花】羁绊。",
+  "icon": "assets/icons/s19_item_DA_IonicSpark19_Emblem.svg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Jazz19_Emblem",
+  "name": "爵士乐纹章",
+  "en": null,
+  "category": "emblem",
+  "composition": [],
+  "compositionNames": [],
+  "desc": "携带者获得【爵士乐】羁绊。\n\n难以捉摸 - 无法被打造。",
+  "icon": "assets/icons/s19_item_DA_Jazz19_Emblem.svg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Juggernaut19_Emblem",
+  "name": "主宰纹章",
+  "en": null,
+  "category": "emblem",
+  "composition": [],
+  "compositionNames": [],
+  "desc": "携带者获得【主宰】羁绊，以及不可阻挡效果。\n\n携带者每拥有1000最大生命值，就会获得5%伤害增幅。\n\n难以捉摸 - 无法被打造。",
+  "icon": "assets/icons/s19_item_DA_Juggernaut19_Emblem.svg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_KDA19_Emblem",
+  "name": "K/DA纹章",
+  "en": null,
+  "category": "emblem",
+  "composition": [
+   "DA_Component_Spatula",
+   "DA_Component_NeedlesslyLargeRod"
+  ],
+  "compositionNames": [
+   "金铲铲",
+   "无用大棒"
+  ],
+  "desc": "携带者获得【K/DA】羁绊。",
+  "icon": "assets/icons/s19_item_DA_KDA19_Emblem.svg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Manager19_Emblem",
+  "name": "经纪人纹章",
+  "en": null,
+  "category": "emblem",
+  "composition": [],
+  "compositionNames": [],
+  "desc": "携带者获得【经纪人】羁绊。\n\n在施放技能时，将携带者消耗法力值的20%提供给位于【聚光灯格】内的友军。\n\n难以捉摸 - 无法被打造。",
+  "icon": "assets/icons/s19_item_DA_Manager19_Emblem.svg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Mosher19_Emblem",
+  "name": "舞者纹章",
+  "en": null,
+  "category": "emblem",
+  "composition": [
+   "DA_Component_FryingPan",
+   "DA_Component_NegatronCloak"
+  ],
+  "compositionNames": [
+   "金锅锅",
+   "负极斗篷"
+  ],
+  "desc": "携带者获得【舞者】羁绊。\n\n基于敌人的已损失生命值，对其造成至多40%额外伤害。",
+  "icon": "assets/icons/s19_item_DA_Mosher19_Emblem.svg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Oceansong19_Emblem",
+  "name": "海之歌纹章",
+  "en": null,
+  "category": "emblem",
+  "composition": [
+   "DA_Component_Spatula",
+   "DA_Component_TearOfTheGoddess"
+  ],
+  "compositionNames": [
+   "金铲铲",
+   "女神之泪"
+  ],
+  "desc": "携带者获得【海之歌】羁绊。",
+  "icon": "assets/icons/s19_item_DA_Oceansong19_Emblem.svg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Pentakill19_Emblem",
+  "name": "五杀乐队纹章",
+  "en": null,
+  "category": "emblem",
+  "composition": [
+   "DA_Component_Spatula",
+   "DA_Component_BFSword"
+  ],
+  "compositionNames": [
+   "金铲铲",
+   "暴风大剑"
+  ],
+  "desc": "携带者获得【五杀乐队】羁绊。",
+  "icon": "assets/icons/s19_item_DA_Pentakill19_Emblem.svg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_RanduinsOmen",
+  "name": "兰顿之兆",
+  "en": null,
+  "category": "support",
+  "composition": [],
+  "compositionNames": [],
+  "desc": "提供40护甲和魔法抗性给携带者和1格内的友军。",
+  "icon": "assets/icons/s19_item_DA_RanduinsOmen.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Renegade19_Emblem",
+  "name": "非主流纹章",
+  "en": null,
+  "category": "emblem",
+  "composition": [
+   "DA_Component_FryingPan",
+   "DA_Component_SparringGloves"
+  ],
+  "compositionNames": [
+   "金锅锅",
+   "拳套"
+  ],
+  "desc": "携带者获得【非主流】羁绊。\n\n暴击有50%几率造成40%额外暴击伤害。",
+  "icon": "assets/icons/s19_item_DA_Renegade19_Emblem.svg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Swiftstriker19_Emblem",
+  "name": "迅击鼓手纹章",
+  "en": null,
+  "category": "emblem",
+  "composition": [
+   "DA_Component_FryingPan",
+   "DA_Component_RecurveBow"
+  ],
+  "compositionNames": [
+   "金锅锅",
+   "反曲之弓"
+  ],
+  "desc": "携带者获得【迅击鼓手】羁绊。\n\n攻击造成?额外真实伤害。\n\n伤害基于阶段数提升。",
+  "icon": "assets/icons/s19_item_DA_Swiftstriker19_Emblem.svg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_TrueDamage19_Emblem",
+  "name": "真实伤害纹章",
+  "en": null,
+  "category": "emblem",
+  "composition": [],
+  "compositionNames": [],
+  "desc": "携带者获得【真实伤害】羁绊。\n\n难以捉摸 - 无法被打造。",
+  "icon": "assets/icons/s19_item_DA_TrueDamage19_Emblem.svg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Virtuosos19_Emblem",
+  "name": "古典乐纹章",
+  "en": null,
+  "category": "emblem",
+  "composition": [
+   "DA_Component_Spatula",
+   "DA_Component_RecurveBow"
+  ],
+  "compositionNames": [
+   "金铲铲",
+   "反曲之弓"
+  ],
+  "desc": "携带者获得【古典乐】羁绊。被其技能命中的敌人会陷入沉醉3秒。\n\n陷入【沉醉】的敌人会为【古典乐】弈子提供加成。",
+  "icon": "assets/icons/s19_item_DA_Virtuosos19_Emblem.svg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_ZZRotPortal",
+  "name": "兹若特传送门",
+  "en": null,
+  "category": "support",
+  "composition": [],
+  "compositionNames": [],
+  "desc": "召唤1个大型虚灵。它的强度基于阶段数提升。",
+  "icon": "assets/icons/s19_item_DA_ZZRotPortal.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_ZekesHerald",
+  "name": "基克的先驱",
+  "en": null,
+  "category": "support",
+  "composition": [],
+  "compositionNames": [],
+  "desc": "提供33%攻击速度给携带者和同一排2格内的友军。",
+  "icon": "assets/icons/s19_item_DA_ZekesHerald.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "TFT_Emblem_CHANGEME",
+  "name": "天才纹章",
+  "en": null,
+  "category": "emblem",
+  "composition": [
+   "DA_Component_FryingPan",
+   "DA_Component_TearOfTheGoddess"
+  ],
+  "compositionNames": [
+   "金锅锅",
+   "女神之泪"
+  ],
+  "desc": "携带者获得【天才】羁绊。\n\n施放技能时，每消耗15法力值，就会获得1%最大生命值。",
+  "icon": "assets/icons/s19_item_TFT_Emblem_CHANGEME.svg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
   "id": "DA_AdaptiveHelm",
   "name": "适应性头盔",
   "en": null,
@@ -28266,25 +28752,6 @@
   "compositionNames": [],
   "desc": "从所有来源中获得额外的30%法力值。携带者获得基于其角色定位的一个额外加成：\n\n坦克和战士：获得85护甲和魔法抗性。\n\n其它角色定位：获得35%物理加成和法术加成。",
   "icon": "assets/icons/s19_item_DA_AdaptiveHelm_Radiant.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Arcanist19_Emblem",
-  "name": "法师纹章",
-  "en": null,
-  "category": "emblem",
-  "composition": [
-   "DA_Component_FryingPan",
-   "DA_Component_NeedlesslyLargeRod"
-  ],
-  "compositionNames": [
-   "金锅锅",
-   "无用大棒"
-  ],
-  "desc": "携带者获得【法师】羁绊。\n\n在击杀时获得10法力值。",
-  "icon": "assets/icons/s19_item_DA_Arcanist19_Emblem.svg",
   "sets": [
    "s19"
   ]
@@ -28361,19 +28828,6 @@
   ]
  },
  {
-  "id": "DA_Artifact_CappaJuice",
-  "name": "帽子饮品",
-  "en": null,
-  "category": "artifact",
-  "composition": [],
-  "compositionNames": [],
-  "desc": "携带者在每次参与击杀后戴上1顶帽子。携带者从每顶帽子中获得1%物理加成和法术加成。阵亡时，失去20%总帽子数。\n\n当前帽子数：?",
-  "icon": "assets/icons/s19_item_DA_Artifact_CappaJuice.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_Artifact_Dawncore",
   "name": "黎明核心",
   "en": null,
@@ -28382,19 +28836,6 @@
   "compositionNames": [],
   "desc": "携带者施放技能所消耗的法力值降低10。后续每次施放技能时，会使所消耗的法力值降低5%，直至最小值15。",
   "icon": "assets/icons/s19_item_DA_Artifact_Dawncore.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Artifact_DeathsDefiance",
-  "name": "死亡蔑视",
-  "en": null,
-  "category": "artifact",
-  "composition": [],
-  "compositionNames": [],
-  "desc": "携带者受到伤害的50%会转而在4秒内作为非致命伤害逐渐承受。\n\n唯一 - 每个弈子仅可装备1件",
-  "icon": "assets/icons/s19_item_DA_Artifact_DeathsDefiance.png",
   "sets": [
    "s19"
   ]
@@ -28789,25 +29230,6 @@
   ]
  },
  {
-  "id": "DA_Bodyguard19_Emblem",
-  "name": "护卫纹章",
-  "en": null,
-  "category": "emblem",
-  "composition": [
-   "DA_Component_FryingPan",
-   "DA_Component_ChainVest"
-  ],
-  "compositionNames": [
-   "金锅锅",
-   "锁子甲"
-  ],
-  "desc": "携带者获得【护卫】羁绊。\n\n获得相当于20%总护甲的物理加成和相当于20%总魔法抗性的法术加成。",
-  "icon": "assets/icons/s19_item_DA_Bodyguard19_Emblem.svg",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_BrambleVest",
   "name": "棘刺背心",
   "en": null,
@@ -28835,32 +29257,6 @@
   "compositionNames": [],
   "desc": "获得12%最大生命值。\n\n使来自攻击的伤害降低10%。在被任一攻击命中时，对邻格所有敌人造成200魔法伤害。\n\n冷却时间：2秒",
   "icon": "assets/icons/s19_item_DA_BrambleVestRadiant.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_ChaliceOfPower",
-  "name": "能量圣杯",
-  "en": null,
-  "category": "support",
-  "composition": [],
-  "compositionNames": [],
-  "desc": "提供25%法术加成和1法力回复给携带者和同一排2格内的友军。",
-  "icon": "assets/icons/s19_item_DA_ChaliceOfPower.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Choreographer19_Emblem",
-  "name": "编舞师纹章",
-  "en": null,
-  "category": "emblem",
-  "composition": [],
-  "compositionNames": [],
-  "desc": "携带者获得【编舞师】羁绊，并根据其位于前2排还是后2排获得额外加成。\n\n前排：提升25%治疗量和护盾值。\n\n后排：20%攻击速度和额外移动速度。\n\n难以捉摸 - 无法被打造。",
-  "icon": "assets/icons/s19_item_DA_Choreographer19_Emblem.svg",
   "sets": [
    "s19"
   ]
@@ -29060,25 +29456,6 @@
   ]
  },
  {
-  "id": "DA_DemonVision19_Emblem",
-  "name": "摇滚恶魔纹章",
-  "en": null,
-  "category": "emblem",
-  "composition": [
-   "DA_Component_Spatula",
-   "DA_Component_SparringGloves"
-  ],
-  "compositionNames": [
-   "金铲铲",
-   "拳套"
-  ],
-  "desc": "携带者获得【摇滚恶魔】羁绊。",
-  "icon": "assets/icons/s19_item_DA_DemonVision19_Emblem.svg",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_DragonsClaw",
   "name": "巨龙之爪",
   "en": null,
@@ -29175,25 +29552,6 @@
   ]
  },
  {
-  "id": "DA_Frontman19_Emblem",
-  "name": "主唱纹章",
-  "en": null,
-  "category": "emblem",
-  "composition": [
-   "DA_Component_FryingPan",
-   "DA_Component_GiantsBelt"
-  ],
-  "compositionNames": [
-   "金锅锅",
-   "巨人腰带"
-  ],
-  "desc": "携带者获得【主唱】羁绊。\n\n每过5秒，携带者的下次攻击会造成相当于其12%最大生命值的魔法伤害。",
-  "icon": "assets/icons/s19_item_DA_Frontman19_Emblem.svg",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_GargoyleStoneplate",
   "name": "石像鬼石板甲",
   "en": null,
@@ -29253,19 +29611,6 @@
   "compositionNames": [],
   "desc": "对抗坦克时获得30%额外伤害增幅。",
   "icon": "assets/icons/s19_item_DA_GiantSlayer_Radiant.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_GlitterBomb19_Emblem",
-  "name": "高能流行纹章",
-  "en": null,
-  "category": "emblem",
-  "composition": [],
-  "compositionNames": [],
-  "desc": "携带者获得【高能流行】羁绊。\n\n难以捉摸 - 无法被打造。",
-  "icon": "assets/icons/s19_item_DA_GlitterBomb19_Emblem.svg",
   "sets": [
    "s19"
   ]
@@ -29335,51 +29680,6 @@
   ]
  },
  {
-  "id": "DA_Heartsteel19_Emblem",
-  "name": "心之钢纹章",
-  "en": null,
-  "category": "emblem",
-  "composition": [
-   "DA_Component_Spatula",
-   "DA_Component_ChainVest"
-  ],
-  "compositionNames": [
-   "金铲铲",
-   "锁子甲"
-  ],
-  "desc": "携带者获得【心之钢】羁绊。\n\n【本命】效果：获得每种【心之钢】加成的125%。",
-  "icon": "assets/icons/s19_item_DA_Heartsteel19_Emblem.svg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Heavenscale19_DangerousItem",
-  "name": "异兽绘卷",
-  "en": null,
-  "category": "synergy",
-  "composition": [],
-  "compositionNames": [],
-  "desc": "立刻获得相当于你20%玩家生命值的经验值(??经验值)。吞噬万曲之兽对你虎视眈眈，这份威压将笼罩至游戏结束。如果你连续输掉2场玩家对战，异兽会将你吞噬！\n\n当你赢得玩家对战时，获得4经验值，若你已到达10级则获得200经验值。通过获得999经验值到达11级后，你将开悟异兽，并羽化登仙。\n\n只能由【国风】弈子携带该装备。",
-  "icon": "assets/icons/s19_item_DA_Heavenscale19_DangerousItem.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Heavenscale19_HeavenlyPrayer",
-  "name": "天祈绘卷",
-  "en": null,
-  "category": "synergy",
-  "composition": [],
-  "compositionNames": [],
-  "desc": "每回合：配备1件随机推荐装备。\n\n只能由【国风】弈子携带该装备。",
-  "icon": "assets/icons/s19_item_DA_Heavenscale19_HeavenlyPrayer.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_HextechGunblade",
   "name": "海克斯科技枪刃",
   "en": null,
@@ -29407,44 +29707,6 @@
   "compositionNames": [],
   "desc": "为生命值百分比最低的友军提供相当于造成伤害40%的治疗。\n\n友军治疗：?",
   "icon": "assets/icons/s19_item_DA_HextechGunbladeRadiant.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Hitmaker19_Emblem",
-  "name": "音乐制作人纹章",
-  "en": null,
-  "category": "emblem",
-  "composition": [
-   "DA_Component_FryingPan",
-   "DA_Component_BFSword"
-  ],
-  "compositionNames": [
-   "金锅锅",
-   "暴风大剑"
-  ],
-  "desc": "携带者获得【音乐制作人】羁绊。\n\n变为1个额外的【金曲制作人】。",
-  "icon": "assets/icons/s19_item_DA_Hitmaker19_Emblem.svg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_IllBeats19_Emblem",
-  "name": "大触打击乐纹章",
-  "en": null,
-  "category": "emblem",
-  "composition": [
-   "DA_Component_Spatula",
-   "DA_Component_GiantsBelt"
-  ],
-  "compositionNames": [
-   "金铲铲",
-   "巨人腰带"
-  ],
-  "desc": "携带者获得【大触打击乐】羁绊。",
-  "icon": "assets/icons/s19_item_DA_IllBeats19_Emblem.svg",
   "sets": [
    "s19"
   ]
@@ -29501,25 +29763,6 @@
   ]
  },
  {
-  "id": "DA_IonicSpark19_Emblem",
-  "name": "离子火花纹章",
-  "en": null,
-  "category": "emblem",
-  "composition": [
-   "DA_Component_Spatula",
-   "DA_Component_NegatronCloak"
-  ],
-  "compositionNames": [
-   "金铲铲",
-   "负极斗篷"
-  ],
-  "desc": "携带者获得【离子火花】羁绊。",
-  "icon": "assets/icons/s19_item_DA_IonicSpark19_Emblem.svg",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_IonicSparkRadiant",
   "name": "光明版离子火花",
   "en": null,
@@ -29541,19 +29784,6 @@
   "compositionNames": [],
   "desc": "在22秒后，获得100%最大生命值、12法力回复和120%伤害增幅，持续到战斗环节结束。",
   "icon": "assets/icons/s19_item_DA_Item_Artifact_TalismanOfAscension.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Jazz19_Emblem",
-  "name": "爵士乐纹章",
-  "en": null,
-  "category": "emblem",
-  "composition": [],
-  "compositionNames": [],
-  "desc": "携带者获得【爵士乐】羁绊。\n\n难以捉摸 - 无法被打造。",
-  "icon": "assets/icons/s19_item_DA_Jazz19_Emblem.svg",
   "sets": [
    "s19"
   ]
@@ -29586,38 +29816,6 @@
   "compositionNames": [],
   "desc": "获得技能暴击。\n\n【技能暴击】：技能伤害可以造成暴击。额外的【技能暴击】提供10%暴击伤害。",
   "icon": "assets/icons/s19_item_DA_JeweledGauntletRadiant.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Juggernaut19_Emblem",
-  "name": "主宰纹章",
-  "en": null,
-  "category": "emblem",
-  "composition": [],
-  "compositionNames": [],
-  "desc": "携带者获得【主宰】羁绊，以及不可阻挡效果。\n\n携带者每拥有1000最大生命值，就会获得5%伤害增幅。\n\n难以捉摸 - 无法被打造。",
-  "icon": "assets/icons/s19_item_DA_Juggernaut19_Emblem.svg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_KDA19_Emblem",
-  "name": "K/DA纹章",
-  "en": null,
-  "category": "emblem",
-  "composition": [
-   "DA_Component_Spatula",
-   "DA_Component_NeedlesslyLargeRod"
-  ],
-  "compositionNames": [
-   "金铲铲",
-   "无用大棒"
-  ],
-  "desc": "携带者获得【K/DA】羁绊。",
-  "icon": "assets/icons/s19_item_DA_KDA19_Emblem.svg",
   "sets": [
    "s19"
   ]
@@ -29687,19 +29885,6 @@
   ]
  },
  {
-  "id": "DA_Manager19_Emblem",
-  "name": "经纪人纹章",
-  "en": null,
-  "category": "emblem",
-  "composition": [],
-  "compositionNames": [],
-  "desc": "携带者获得【经纪人】羁绊。\n\n在施放技能时，将携带者消耗法力值的20%提供给位于【聚光灯格】内的友军。\n\n难以捉摸 - 无法被打造。",
-  "icon": "assets/icons/s19_item_DA_Manager19_Emblem.svg",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_Morellonomicon",
   "name": "莫雷洛秘典",
   "en": null,
@@ -29732,25 +29917,6 @@
   ]
  },
  {
-  "id": "DA_Mosher19_Emblem",
-  "name": "舞者纹章",
-  "en": null,
-  "category": "emblem",
-  "composition": [
-   "DA_Component_FryingPan",
-   "DA_Component_NegatronCloak"
-  ],
-  "compositionNames": [
-   "金锅锅",
-   "负极斗篷"
-  ],
-  "desc": "携带者获得【舞者】羁绊。\n\n基于敌人的已损失生命值，对其造成至多40%额外伤害。",
-  "icon": "assets/icons/s19_item_DA_Mosher19_Emblem.svg",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_NashorsTooth",
   "name": "纳什之牙",
   "en": null,
@@ -29778,44 +29944,6 @@
   "compositionNames": [],
   "desc": "每次普攻提供4额外法力值，如果暴击则提升至6额外法力值。",
   "icon": "assets/icons/s19_item_DA_NashorsToothRadiant.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Oceansong19_Emblem",
-  "name": "海之歌纹章",
-  "en": null,
-  "category": "emblem",
-  "composition": [
-   "DA_Component_Spatula",
-   "DA_Component_TearOfTheGoddess"
-  ],
-  "compositionNames": [
-   "金铲铲",
-   "女神之泪"
-  ],
-  "desc": "携带者获得【海之歌】羁绊。",
-  "icon": "assets/icons/s19_item_DA_Oceansong19_Emblem.svg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Pentakill19_Emblem",
-  "name": "五杀乐队纹章",
-  "en": null,
-  "category": "emblem",
-  "composition": [
-   "DA_Component_Spatula",
-   "DA_Component_BFSword"
-  ],
-  "compositionNames": [
-   "金铲铲",
-   "暴风大剑"
-  ],
-  "desc": "携带者获得【五杀乐队】羁绊。",
-  "icon": "assets/icons/s19_item_DA_Pentakill19_Emblem.svg",
   "sets": [
    "s19"
   ]
@@ -29917,19 +30045,6 @@
   ]
  },
  {
-  "id": "DA_RanduinsOmen",
-  "name": "兰顿之兆",
-  "en": null,
-  "category": "support",
-  "composition": [],
-  "compositionNames": [],
-  "desc": "提供40护甲和魔法抗性给携带者和1格内的友军。",
-  "icon": "assets/icons/s19_item_DA_RanduinsOmen.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_RedBuff",
   "name": "红霸符",
   "en": null,
@@ -29957,25 +30072,6 @@
   "compositionNames": [],
   "desc": "攻击和技能的伤害对敌人们造成持续5秒的2%灼烧效果和33%重伤效果。\n\n灼烧：每秒造成目标一部分最大生命值的真实伤害\n重伤：降低受到的治疗效果",
   "icon": "assets/icons/s19_item_DA_RedBuffRadiant.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Renegade19_Emblem",
-  "name": "非主流纹章",
-  "en": null,
-  "category": "emblem",
-  "composition": [
-   "DA_Component_FryingPan",
-   "DA_Component_SparringGloves"
-  ],
-  "compositionNames": [
-   "金锅锅",
-   "拳套"
-  ],
-  "desc": "携带者获得【非主流】羁绊。\n\n暴击有50%几率造成40%额外暴击伤害。",
-  "icon": "assets/icons/s19_item_DA_Renegade19_Emblem.svg",
   "sets": [
    "s19"
   ]
@@ -30173,25 +30269,6 @@
   ]
  },
  {
-  "id": "DA_Swiftstriker19_Emblem",
-  "name": "迅击鼓手纹章",
-  "en": null,
-  "category": "emblem",
-  "composition": [
-   "DA_Component_FryingPan",
-   "DA_Component_RecurveBow"
-  ],
-  "compositionNames": [
-   "金锅锅",
-   "反曲之弓"
-  ],
-  "desc": "携带者获得【迅击鼓手】羁绊。\n\n攻击造成?额外真实伤害。\n\n伤害基于阶段数提升。",
-  "icon": "assets/icons/s19_item_DA_Swiftstriker19_Emblem.svg",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_TacticiansCape",
   "name": "金锅铲冠冕",
   "en": null,
@@ -30313,38 +30390,6 @@
   ]
  },
  {
-  "id": "DA_TrueDamage19_Emblem",
-  "name": "真实伤害纹章",
-  "en": null,
-  "category": "emblem",
-  "composition": [],
-  "compositionNames": [],
-  "desc": "携带者获得【真实伤害】羁绊。\n\n难以捉摸 - 无法被打造。",
-  "icon": "assets/icons/s19_item_DA_TrueDamage19_Emblem.svg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Virtuosos19_Emblem",
-  "name": "古典乐纹章",
-  "en": null,
-  "category": "emblem",
-  "composition": [
-   "DA_Component_Spatula",
-   "DA_Component_RecurveBow"
-  ],
-  "compositionNames": [
-   "金铲铲",
-   "反曲之弓"
-  ],
-  "desc": "携带者获得【古典乐】羁绊。被其技能命中的敌人会陷入沉醉3秒。\n\n陷入【沉醉】的敌人会为【古典乐】弈子提供加成。",
-  "icon": "assets/icons/s19_item_DA_Virtuosos19_Emblem.svg",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_VoidStaff",
   "name": "虚空之杖",
   "en": null,
@@ -30404,51 +30449,6 @@
   "compositionNames": [],
   "desc": "获得36%最大生命值。",
   "icon": "assets/icons/s19_item_DA_WarmogsArmorRadiant.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_ZZRotPortal",
-  "name": "兹若特传送门",
-  "en": null,
-  "category": "support",
-  "composition": [],
-  "compositionNames": [],
-  "desc": "召唤1个大型虚灵。它的强度基于阶段数提升。",
-  "icon": "assets/icons/s19_item_DA_ZZRotPortal.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_ZekesHerald",
-  "name": "基克的先驱",
-  "en": null,
-  "category": "support",
-  "composition": [],
-  "compositionNames": [],
-  "desc": "提供33%攻击速度给携带者和同一排2格内的友军。",
-  "icon": "assets/icons/s19_item_DA_ZekesHerald.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "TFT_Emblem_CHANGEME",
-  "name": "天才纹章",
-  "en": null,
-  "category": "emblem",
-  "composition": [
-   "DA_Component_FryingPan",
-   "DA_Component_TearOfTheGoddess"
-  ],
-  "compositionNames": [
-   "金锅锅",
-   "女神之泪"
-  ],
-  "desc": "携带者获得【天才】羁绊。\n\n施放技能时，每消耗15法力值，就会获得1%最大生命值。",
-  "icon": "assets/icons/s19_item_TFT_Emblem_CHANGEME.svg",
   "sets": [
    "s19"
   ]

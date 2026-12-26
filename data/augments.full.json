@@ -22989,34 +22989,6 @@
   ]
  },
  {
-  "id": "DA_18_FOURcing",
-  "name": "四之力",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "获得一个随机4费弈子。该弈子每携带1件装备，你的队伍获得120生命值。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_18_FOURcing.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_18_WeightTheWorth",
-  "name": "等待得值",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "你首次将1个弈子升至3星时，在剩余游戏时间内的每回合都会获得1个其1星复制体。将与该弈子相同的弈子再次升至3星时，还会提供更多的1星复制体。获得1个【次级英雄复制器】。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_18_WeightTheWorth.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_19_AimHigh",
   "name": "志存高远",
   "en": null,
@@ -23633,34 +23605,6 @@
   ]
  },
  {
-  "id": "DA_AdvancedLoan",
-  "name": "高级贷款",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "获得24金币。你的下一个强化符文阶位降低一级。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_AdvancedLoan.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_AdvancedLoanPlus",
-  "name": "高级贷款+",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "获得33金币。你的下一个强化符文阶位降低一阶。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_AdvancedLoanPlus.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_AllThatShimmers",
   "name": "闪若金鳞",
   "en": null,
@@ -23703,20 +23647,6 @@
   ]
  },
  {
-  "id": "DA_ArcaneViktory",
-  "name": "双城赢家",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "在战斗开始8秒后，晕眩所有敌方弈子1.5秒。在战斗18秒后，重复该效果。\n\n2024云顶之弈澳门公开赛",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_ArcaneViktory.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_ArmedAndGenerous",
   "name": "悬枪济世",
   "en": null,
@@ -23740,20 +23670,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_ArmorStand.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Ascension",
-  "name": "飞升",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "在战斗开始12秒后，你的队伍获得35%伤害增幅。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_Ascension.jpg",
   "sets": [
    "s19"
   ]
@@ -23838,6 +23754,1322 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_Augment19_Manager_StakeholderMeetingLate.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_BattleOfTheBands",
+  "name": "乐队之战",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "如果你拥有2支及以上的已激活乐队，你的队伍获得18%物理加成和法术加成。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_BattleOfTheBands.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_BeltSmith1",
+  "name": "带之工匠",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "获得1件由【巨人腰带】合成的随机成装。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_BeltSmith1.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_BeltSmith2",
+  "name": "带之工匠 II",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "立刻获得1件由【巨人腰带】合成的随机成装，并在1个回合后再获得1件。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_BeltSmith2.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_BoosterBox",
+  "name": "强化宝盒",
+  "en": null,
+  "tier": "棱彩",
+  "rarityKey": "prismatic",
+  "desc": "立刻以及接下来的2个阶段开始时，获得一组弈子。(保证至少一个全息弈子！)",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_BoosterBox.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_BundleOShroomsGold",
+  "name": "蘑菇大礼包 II",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "获得11个蘑菇，每个蘑菇提供其中一项奖励：1次刷新、2经验值或3玩家生命值。\n\n蘑菇有小概率变成巨型蘑菇，并提供双倍战利品。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_BundleOShroomsGold.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_BundleOShroomsSilver",
+  "name": "蘑菇大礼包",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "获得6个蘑菇，每个蘑菇提供其中一项奖励：1次刷新、2经验值或3玩家生命值。\n\n蘑菇有小概率变成巨型蘑菇，并提供双倍战利品。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_BundleOShroomsSilver.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_CaretakersAlly",
+  "name": "游神的盟友",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "立即获得1个随机2费弈子。在你每次升级时，再次获得1个相同弈子。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_CaretakersAlly.jpg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_CasterApprentice",
+  "name": "法师学徒",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "获得1个【女神之泪】。在3个玩家对战回合后，获得1个【无用大棒】。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_CasterApprentice.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_ChaliceOfPowerAugment",
+  "name": "能量圣杯",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "获得1个【能量圣杯】，该装备能提供25%法术加成和1法力回复给携带者和同一排2格内的友军。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_ChaliceOfPowerAugment.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_ChampionAirdrop",
+  "name": "弈子空投",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "立刻获得3个2费弈子，并在5个回合后再获得3个。每次空投后，下次空投需等待的回合数和提供的弈子数量都会增加1。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_ChampionAirdrop.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_CheatCode",
+  "name": "作弊码",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "立刻以及每阶段开始时，获得1条新的“作弊码”。当你完成“作弊码”规定的动作序列时，获得1个奖励(每条“作弊码”仅限1次)。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_CheatCode.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_CheatCodeGold",
+  "name": "作弊码 II",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "立刻以及每阶段开始时，获得1条新的“作弊码”。当你完成“作弊码”规定的动作序列时，获得1个奖励(每条“作弊码”仅限1次)。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_CheatCodeGold.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_CheatCodePrismatic",
+  "name": "作弊码 III",
+  "en": null,
+  "tier": "棱彩",
+  "rarityKey": "prismatic",
+  "desc": "立刻以及每阶段开始时，获得1条新的“作弊码”。当你完成“作弊码”规定的动作序列时，获得1个奖励(每条“作弊码”仅限1次)。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_CheatCodePrismatic.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Choreographer19_DanceParty",
+  "name": "舞蹈派对",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "当你赢得战斗时，每有1个存活的弈子，就会有5%几率掉落1金币。每登场1个【编舞师】，该几率还会再提升15%。获得2个【编舞师】。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_Choreographer19_DanceParty.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Classical19_CombatAugment",
+  "name": "在剧院中永生",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "最先阵亡的3名友军会变为雕像。当雕像阵亡时，其会使邻格的敌人陷入【沉醉】4秒。获得1个【卡特琳娜】和1个【烈娜塔·戈拉斯克】。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_Classical19_CombatAugment.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Cloning",
+  "name": "克隆",
+  "en": null,
+  "tier": "棱彩",
+  "rarityKey": "prismatic",
+  "desc": "每场玩家对战后，获得1个在你棋盘上随机弈子的复制体。\n\n如果你不同的弈子少于3个，你会转而获得金币。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_Cloning.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_CritQuintessence",
+  "name": "暴击符文",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "获得8金币。你的队伍获得1%暴击几率。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_CritQuintessence.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_CritQuintessencePlus",
+  "name": "暴击符文+",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "获得14金币。你的队伍获得1%暴击几率。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_CritQuintessencePlus.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_CursedCrown",
+  "name": "诅咒冠冕",
+  "en": null,
+  "tier": "棱彩",
+  "rarityKey": "prismatic",
+  "desc": "获得+2最大队伍规模，但你在输掉一场玩家对战回合后会承受2倍的玩家伤害。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_CursedCrown.jpg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_StrangeDuet",
+  "name": "奇异二重奏",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "战斗开始时，你独立成对的友军获得3%伤害减免和5%伤害增幅。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_StrangeDuet.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_StrangeDuetII",
+  "name": "奇异二重奏 II",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "战斗开始时，你独立成对的友军获得5%伤害减免和8%伤害增幅。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_StrangeDuetII.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_StrangeDuetIII",
+  "name": "奇异二重奏 III",
+  "en": null,
+  "tier": "棱彩",
+  "rarityKey": "prismatic",
+  "desc": "战斗开始时，你独立成对的友军获得8%伤害减免和14%伤害增幅。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_StrangeDuetIII.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_DemonVision19_Deathbringer",
+  "name": "寄灭绝于偶像",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "【摇滚恶魔】弈子或【地狱偶像】每参与2次击杀，就会为【地狱偶像】永久提供15生命值、2%物理加成和法术加成。获得1个【韦鲁斯】、1个【奥拉夫】和1个【卡蜜尔】。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_DemonVision19_Deathbringer.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_DemonVision19_RockAllNite",
+  "name": "彻夜摇滚",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "【摇滚恶魔】弈子获得10%物理加成和法术加成。【地狱偶像】每存活2秒，他们还会再获得1%该加成。获得1个【韦鲁斯】、1个【奥拉夫】和1个【卡蜜尔】。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_DemonVision19_RockAllNite.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_DoubleTrouble",
+  "name": "好事成双",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "如果你恰好登场了相同英雄的2个弈子，那么他们都会获得30%物理加成和法术加成、30护甲和魔法抗性。当你将弈子升至3星时，获得该英雄的1个2星弈子。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_DoubleTrouble.jpg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_DuoQueue",
+  "name": "双排",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "获得2个随机5费弈子和2件相同的随机基础装备。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_DuoQueue.jpg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_DuplicatorDeal",
+  "name": "盗宗逆徒",
+  "en": null,
+  "tier": "棱彩",
+  "rarityKey": "prismatic",
+  "desc": "获得3个【英雄复制器】。但你不能再将弈子升至3星。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_DuplicatorDeal.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Elise19_HeroAugment",
+  "name": "齿痕",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "获得1个【伊莉丝】。你最强大的那个【伊莉丝】成为一个魔法刺客，且可以噬咬敌人1次。她在获得击杀后，可以再次噬咬低生命值的敌人。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_Elise19_HeroAugment.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_FeelingLuckyPlus",
+  "name": "手气不错+",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "获得18金币，然后抛掷1枚硬币。如果硬币正面朝上，额外获得6金币。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_FeelingLuckyPlus.jpg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_FighterApprentice",
+  "name": "战士学徒",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "获得【拳套】。在3个玩家对战回合后，获得1个【锁子甲】。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_FighterApprentice.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_FighterFlight",
+  "name": "战斗机编队",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "你的战士和刺客移动得更快，并获得10%攻击速度。当生命值低于50%时，这些加成翻倍。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_FighterFlight.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_FighterFlightII",
+  "name": "战斗机编队 II",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "你的战士和刺客移动得更快，并获得18%攻击速度。当生命值低于50%时，这些加成翻倍。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_FighterFlightII.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_FourFourTime",
+  "name": "四分之四拍",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "立刻获得4金币、4玩家生命值和4次刷新，并在4个回合后获得1个随机4费弈子。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_FourFourTime.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_GainGoldPlus",
+  "name": "获得28金币",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "获得28金币。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_GainGoldPlus.jpg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_KnowledgeDownloadII",
+  "name": "知识下载 II",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "获得30经验值。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_KnowledgeDownloadII.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Glitterbomb19_RerollExe",
+  "name": "刷新.exe",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "每阶段开始时(以及当前阶段)，获得2次免费刷新，你每拥有250来自【高能流行】的【热度】，还会再获得1次。获得1个2星【吉格斯】。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_Glitterbomb19_RerollExe.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_GoodFOURtune",
+  "name": "四喜临门",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "开启一个由2星4费弈子组成的商店。你只能购买其中一个。获得16金币。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_GoodFOURtune.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_HeartOfSteel",
+  "name": "心之钢",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "获得1个【坚定之心】。【坚定之心】的携带者每存活10秒，【坚定之心】就会额外获得18永久最大生命值。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_HeartOfSteel.jpg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Heavenscale19_TheImmortalJourney",
+  "name": "我欲成仙",
+  "en": null,
+  "tier": "棱彩",
+  "rarityKey": "prismatic",
+  "desc": "获得1个【霞】、1个【朔极之矛】和10金币。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_Heavenscale19_TheImmortalJourney.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_IonicSpark19_ForeverBurningBrighter",
+  "name": "各绽异彩，光芒万丈",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "你的【离子火花】弈子获得5%物理加成和法术加成，每收到粉丝们赠送的50份【礼物】，该加成就会永久提升1%。获得1个【伊莉丝】、1个【芸阿娜】和1个【安妮】。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_IonicSpark19_ForeverBurningBrighter.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_IonicSpark19_LightUpTheSky",
+  "name": "夜空正被点亮",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "每3秒，生命值最高的3个敌人会受到相当于5%最大生命值的魔法伤害。你每登场1个【离子火花】弈子，该伤害还会再提升1%。获得1个【伊莉丝】、1个【芸阿娜】和1个【安妮】。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_IonicSpark19_LightUpTheSky.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_IonicSpark19_OurHeartsAligned",
+  "name": "声浪高涨，心跳合拍",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "【离子火花】弈子每合计消耗650法力值，所有【离子火花】弈子就会获得持续6秒的相当于10%最大生命值的护盾值。获得1个【伊莉丝】、1个【芸阿娜】和1个【安妮】。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_IonicSpark19_OurHeartsAligned.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Jazz19_DigOnThis",
+  "name": "洗耳恭听",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "你的【爵士乐】弈子从【爵士乐】羁绊中获得的生命值和伤害增幅提升220%。获得1个【卢锡安】和1个【加里奥】。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_Jazz19_DigOnThis.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_KDA19_RunningWild",
+  "name": "叫嚣着狂乱的极致",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "战斗开始时，你最强大的2个且身上的装备件数未达到3的【K/DA】弈子获得1件临时的推荐装备和30生命值。获得1个【妮蔻】和1个【莉莉娅】。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_KDA19_RunningWild.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_KDA19_StarPower",
+  "name": "巨星能量",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "当你将1个【K/DA】弈子升至2星时，免费获得1个【K/DA】弈子。获得1个【莉莉娅】和1个【妮蔻】。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_KDA19_StarPower.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Kennen19_HeroAugment",
+  "name": "他是电 他是光",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "获得1个【凯南】。你最强大的那个【凯南】成为一个魔法刺客。他在获得击杀后，会永久增加其技能的真实伤害。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_Kennen19_HeroAugment.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_KnowledgeDownloadI",
+  "name": "知识下载",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "获得20经验值。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_KnowledgeDownloadI.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Lillia19_HeroAugment",
+  "name": "我又蹦又唱",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "获得1个【莉莉娅】。你最强大的那个【莉莉娅】成为一个魔法战士，围绕着棋盘蹦蹦跳跳，并造成可叠加的持续魔法伤害。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_Lillia19_HeroAugment.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_MadScience",
+  "name": "科学狂人",
+  "en": null,
+  "tier": "棱彩",
+  "rarityKey": "prismatic",
+  "desc": "每名友军会随机变得更大或更小。\n\n变大的友军获得12%最大生命值、16%物理加成和法术加成。变小的友军获得11%伤害减免和16%攻击速度",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_MadScience.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_MarksmanApprentice",
+  "name": "射手学徒",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "获得1个【反曲之弓】。在3个玩家对战回合后，获得1个【暴风大剑】。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_MarksmanApprentice.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Oceansong19_EconAugment",
+  "name": "赶海",
+  "en": null,
+  "tier": "棱彩",
+  "rarityKey": "prismatic",
+  "desc": "在每场玩家对战后，被【海之歌】乐器强化的每个不同的【海之歌】弈子都有几率发掘一些战利品！获得1个【塔里克】、1个【佐伊】和1个【雷克顿】。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_Oceansong19_EconAugment.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Olaf19_HeroAugment",
+  "name": "狂斧渐强音",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "获得1个【奥拉夫】。你最强大的那个【奥拉夫】成为一个远程物理射手。他的技能现在是单体目标技能，每次施放都会使该技能变得更强。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_Olaf19_HeroAugment.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Omelas",
+  "name": "假人祭品",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "获得1个拥有60%伤害减免的【训练假人】。在它存活时，你的弈子受到的所有伤害都会转移给该假人。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_Omelas.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_OneTwosThree",
+  "name": "一二二三",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "获得2个1费弈子、2个2费弈子和1个3费弈子。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_OneTwosThree.jpg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_PandorasBox",
+  "name": "超级变形重组器",
+  "en": null,
+  "tier": "棱彩",
+  "rarityKey": "prismatic",
+  "desc": "你棋盘上的弈子永久变形为1个比自身高1费的随机弈子(最高5费)。然后重铸你的所有装备，获得1个随机黄金阶强化符文，并获得1件随机成装。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_PandorasBox.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Pentakill19_GatheringStorm",
+  "name": "风暴聚集",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "每次通过【五杀乐队】羁绊处决1个敌人时，你的【五杀乐队】弈子都会永久获得6生命值。获得1个【奥拉夫】、1个【纳尔】和1个【卡尔萨斯】。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_Pentakill19_GatheringStorm.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Pinata",
+  "name": "皮纳塔",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "获得1个携带着3个【巨人腰带】的【训练假人】。你的【训练假人】每受到700伤害，就会掉落1金币。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_Pinata.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_RanduinsOmenAugment",
+  "name": "兰顿之兆",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "获得1个【兰顿之兆】，该装备能提供40护甲和魔法抗性给携带者和1格内的友军。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_RanduinsOmenAugment.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Renegade19_HighRolling",
+  "name": "丶掷骰犭王人灬",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "【非主流】击杀敌人时有几率掉落战利品，且该几率会基于暴击几率提升。战利品的价值也可以触发暴击，从而提供更多的奖励。获得1个【奇亚娜】。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_Renegade19_HighRolling.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Renekton19_HeroAugment",
+  "name": "救生员值班中",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "获得1个【雷克顿】。你最强大的那个【雷克顿】成为一个物理战士。他在战斗开始时会惬意地晒着日光浴，但当1名友军陷入危险时会跳入战场。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_Renekton19_HeroAugment.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_ReunionShowI",
+  "name": "重聚演出",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "获得总价值10金币且拥有同一羁绊的弈子。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_ReunionShowI.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_ReunionShowII",
+  "name": "重聚演出 II",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "获得总价值16金币且拥有同一羁绊的弈子。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_ReunionShowII.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Royalties",
+  "name": "版税",
+  "en": null,
+  "tier": "棱彩",
+  "rarityKey": "prismatic",
+  "desc": "获得1个【金铲铲冠冕】和2金币。在剩余游戏时间内，每回合获得2金币。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_Royalties.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Sett19_HeroAugment",
+  "name": "爆梗重拳",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "获得1个【瑟提】。你最强大的那个【瑟提】成为一个物理战士。他现在可以出拳处决敌人，并将其揍飞。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_Sett19_HeroAugment.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_StaffSmith1",
+  "name": "杖之工匠",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "获得1件由【无用大棒】合成的随机成装。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_StaffSmith1.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_StarOfTheShow",
+  "name": "大明星",
+  "en": null,
+  "tier": "棱彩",
+  "rarityKey": "prismatic",
+  "desc": "获得1个2星1费非坦克弈子和1个该弈子某一羁绊的纹章。在3-1回合，额外获得6个该弈子的1星复制体。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_StarOfTheShow.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_StatsOnStats",
+  "name": "属性叠属性",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "立刻以及每过5个回合，获得2个提升属性的消耗品。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_StatsOnStats.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_StatsOnStatsII",
+  "name": "属性叠属性 II",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "立刻以及每过5个回合，获得3个提升属性的消耗品。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_StatsOnStatsII.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_KeepingTempo",
+  "name": "跟上节奏",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "在赢得玩家对战后，获得1次免费商店刷新。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_KeepingTempo.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_SubmitToThePit",
+  "name": "冲进舞池",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "你和你的对手的前2排变为舞池。友军每在舞池中停留1秒，就会获得2.5%物理加成和法术加成。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_SubmitToThePit.jpg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Swiftstriker19_DeathByAThousandCuts",
+  "name": "千刀万剐",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "在【迅击鼓手】攻击250次和1000次后，都会获得1个【成装锻造器】和7金币。获得1个【吉格斯】和1个【芸阿娜】。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_Swiftstriker19_DeathByAThousandCuts.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_SwordSmith1",
+  "name": "剑之工匠",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "获得1件由【暴风大剑】合成的随机成装。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_SwordSmith1.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_TankApprentice",
+  "name": "坦克学徒",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "获得1个【巨人腰带】。在3个玩家对战回合后，获得1个【负极斗篷】。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_TankApprentice.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_ThatsThatEspresso",
+  "name": "浓缩咖啡",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "获得1个【反曲之弓】。你的队伍获得10%攻击速度。战斗开始12秒后，该加成提升至30%。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_ThatsThatEspresso.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_TheDrop",
+  "name": "Drop",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "战斗开始12秒后，你的队伍治疗12%最大生命值，并且敌人受到相当于8%最大生命值的真实伤害。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_TheDrop.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_TheDropGold",
+  "name": "Drop II",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "战斗开始12秒后，你的队伍治疗16%最大生命值，并且敌人受到相当于12%最大生命值的真实伤害。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_TheDropGold.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_ThreeFourTime",
+  "name": "四分之三拍",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "立刻获得3金币、3玩家生命值和3次刷新，并在4个回合后获得1个随机3费弈子。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_ThreeFourTime.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_ThreeStepsAhead",
+  "name": "武者之心，灭而后生",
+  "en": null,
+  "tier": "棱彩",
+  "rarityKey": "prismatic",
+  "desc": "你下3次输掉玩家对战时，每次都会获得1个5费弈子和2件基础装备。\n\n2026【星神】全球总决赛",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_ThreeStepsAhead.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_TrueDamage19_PainIntoPassion",
+  "name": "化痛苦为激情",
+  "en": null,
+  "tier": "棱彩",
+  "rarityKey": "prismatic",
+  "desc": "处于A面时，你每收集30【珠光贵气】，【真实伤害】弈子就会获得1%攻击速度和10生命值。处于B面时，输掉战斗后获得3金币。\n\n获得1个【凯南】、1个【奇亚娜】和1个【赛娜】。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_TrueDamage19_PainIntoPassion.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_BlindBox",
+  "name": "盲盒",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "获得1个随机黄金阶强化符文，但会失去5金币。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_BlindBox.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_BlindBoxII",
+  "name": "盲盒 II",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "获得1个随机棱彩阶强化符文，但会失去8金币。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_BlindBoxII.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_BlindBoxIIPlus",
+  "name": "盲盒 II",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "获得1个随机棱彩阶强化符文，但会失去12金币。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_BlindBoxIIPlus.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_BlindBoxPlus",
+  "name": "盲盒",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "获得1个随机黄金阶强化符文，但会失去8金币。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_BlindBoxPlus.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_BlindBoxPlusPlus",
+  "name": "盲盒",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "获得1个随机黄金阶强化符文，但会失去14金币。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_BlindBoxPlusPlus.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_WorldTour",
+  "name": "世界巡演",
+  "en": null,
+  "tier": "银",
+  "rarityKey": "silver",
+  "desc": "每过7场玩家对战，获得1个【成装锻造器】。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_WorldTour.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_ZZRotAugment",
+  "name": "兹若特传送门",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "获得1个【兹若特传送门】，该装备能召唤1个大型虚灵。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_ZZRotAugment.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_ZekesHeraldAugment",
+  "name": "基克的先驱",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "获得1个【基克的先驱】，该装备能提供33%攻击速度给携带者和同一排2格内的友军。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_ZekesHeraldAugment.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_19_HundredPercentChanceOfSlay",
+  "name": "100%的风头归我",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "获得1个【卡莎】和1个【伊芙琳】。你最强大的那个【卡莎】每次攻击时，她和你最强大的那个【伊芙琳】都会获得3%暴击几率。达到100%时，【伊芙琳】会处决生命值低于12%的敌人。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_19_HundredPercentChanceOfSlay.png",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_18_FOURcing",
+  "name": "四之力",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "获得一个随机4费弈子。该弈子每携带1件装备，你的队伍获得120生命值。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_18_FOURcing.jpg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_18_WeightTheWorth",
+  "name": "等待得值",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "你首次将1个弈子升至3星时，在剩余游戏时间内的每回合都会获得1个其1星复制体。将与该弈子相同的弈子再次升至3星时，还会提供更多的1星复制体。获得1个【次级英雄复制器】。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_18_WeightTheWorth.jpg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_AdvancedLoan",
+  "name": "高级贷款",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "获得24金币。你的下一个强化符文阶位降低一级。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_AdvancedLoan.jpg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_AdvancedLoanPlus",
+  "name": "高级贷款+",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "获得33金币。你的下一个强化符文阶位降低一阶。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_AdvancedLoanPlus.jpg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_ArcaneViktory",
+  "name": "双城赢家",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "在战斗开始8秒后，晕眩所有敌方弈子1.5秒。在战斗18秒后，重复该效果。\n\n2024云顶之弈澳门公开赛",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_ArcaneViktory.jpg",
+  "sets": [
+   "s19"
+  ]
+ },
+ {
+  "id": "DA_Ascension",
+  "name": "飞升",
+  "en": null,
+  "tier": "金",
+  "rarityKey": "gold",
+  "desc": "在战斗开始12秒后，你的队伍获得35%伤害增幅。",
+  "effects": {},
+  "traits": [],
+  "icon": "assets/icons/s19_aug_DA_Ascension.jpg",
   "sets": [
    "s19"
   ]
@@ -23955,20 +25187,6 @@
   ]
  },
  {
-  "id": "DA_BattleOfTheBands",
-  "name": "乐队之战",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "如果你拥有2支及以上的已激活乐队，你的队伍获得18%物理加成和法术加成。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_BattleOfTheBands.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_BeltOverflow",
   "name": "腰带溢流",
   "en": null,
@@ -23978,34 +25196,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_BeltOverflow.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_BeltSmith1",
-  "name": "带之工匠",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "获得1件由【巨人腰带】合成的随机成装。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_BeltSmith1.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_BeltSmith2",
-  "name": "带之工匠 II",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "立刻获得1件由【巨人腰带】合成的随机成装，并在1个回合后再获得1件。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_BeltSmith2.png",
   "sets": [
    "s19"
   ]
@@ -24076,20 +25266,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_BonusGiftPlus.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_BoosterBox",
-  "name": "强化宝盒",
-  "en": null,
-  "tier": "棱彩",
-  "rarityKey": "prismatic",
-  "desc": "立刻以及接下来的2个阶段开始时，获得一组弈子。(保证至少一个全息弈子！)",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_BoosterBox.png",
   "sets": [
    "s19"
   ]
@@ -24193,34 +25369,6 @@
   ]
  },
  {
-  "id": "DA_BundleOShroomsGold",
-  "name": "蘑菇大礼包 II",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "获得11个蘑菇，每个蘑菇提供其中一项奖励：1次刷新、2经验值或3玩家生命值。\n\n蘑菇有小概率变成巨型蘑菇，并提供双倍战利品。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_BundleOShroomsGold.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_BundleOShroomsSilver",
-  "name": "蘑菇大礼包",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "获得6个蘑菇，每个蘑菇提供其中一项奖励：1次刷新、2经验值或3玩家生命值。\n\n蘑菇有小概率变成巨型蘑菇，并提供双倍战利品。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_BundleOShroomsSilver.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_BuriedTreasuresIII",
   "name": "珍藏财宝 III",
   "en": null,
@@ -24305,20 +25453,6 @@
   ]
  },
  {
-  "id": "DA_CaretakersAlly",
-  "name": "游神的盟友",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "立即获得1个随机2费弈子。在你每次升级时，再次获得1个相同弈子。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_CaretakersAlly.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_CaretakersFavor",
   "name": "游神的眷顾",
   "en": null,
@@ -24342,20 +25476,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_CarveAPath.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_CasterApprentice",
-  "name": "法师学徒",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "获得1个【女神之泪】。在3个玩家对战回合后，获得1个【无用大棒】。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_CasterApprentice.png",
   "sets": [
    "s19"
   ]
@@ -24403,20 +25523,6 @@
   ]
  },
  {
-  "id": "DA_ChaliceOfPowerAugment",
-  "name": "能量圣杯",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "获得1个【能量圣杯】，该装备能提供25%法术加成和1法力回复给携带者和同一排2格内的友军。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_ChaliceOfPowerAugment.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_ChampDelivery",
   "name": "弈子配送",
   "en": null,
@@ -24459,90 +25565,6 @@
   ]
  },
  {
-  "id": "DA_ChampionAirdrop",
-  "name": "弈子空投",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "立刻获得3个2费弈子，并在5个回合后再获得3个。每次空投后，下次空投需等待的回合数和提供的弈子数量都会增加1。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_ChampionAirdrop.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_CheatCode",
-  "name": "作弊码",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "立刻以及每阶段开始时，获得1条新的“作弊码”。当你完成“作弊码”规定的动作序列时，获得1个奖励(每条“作弊码”仅限1次)。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_CheatCode.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_CheatCodeGold",
-  "name": "作弊码 II",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "立刻以及每阶段开始时，获得1条新的“作弊码”。当你完成“作弊码”规定的动作序列时，获得1个奖励(每条“作弊码”仅限1次)。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_CheatCodeGold.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_CheatCodePrismatic",
-  "name": "作弊码 III",
-  "en": null,
-  "tier": "棱彩",
-  "rarityKey": "prismatic",
-  "desc": "立刻以及每阶段开始时，获得1条新的“作弊码”。当你完成“作弊码”规定的动作序列时，获得1个奖励(每条“作弊码”仅限1次)。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_CheatCodePrismatic.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Choreographer19_DanceParty",
-  "name": "舞蹈派对",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "当你赢得战斗时，每有1个存活的弈子，就会有5%几率掉落1金币。每登场1个【编舞师】，该几率还会再提升15%。获得2个【编舞师】。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_Choreographer19_DanceParty.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Classical19_CombatAugment",
-  "name": "在剧院中永生",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "最先阵亡的3名友军会变为雕像。当雕像阵亡时，其会使邻格的敌人陷入【沉醉】4秒。获得1个【卡特琳娜】和1个【烈娜塔·戈拉斯克】。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_Classical19_CombatAugment.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_ClearMind",
   "name": "清晰头脑",
   "en": null,
@@ -24552,20 +25574,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_ClearMind.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Cloning",
-  "name": "克隆",
-  "en": null,
-  "tier": "棱彩",
-  "rarityKey": "prismatic",
-  "desc": "每场玩家对战后，获得1个在你棋盘上随机弈子的复制体。\n\n如果你不同的弈子少于3个，你会转而获得金币。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_Cloning.png",
   "sets": [
    "s19"
   ]
@@ -24697,34 +25705,6 @@
   ]
  },
  {
-  "id": "DA_CritQuintessence",
-  "name": "暴击符文",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "获得8金币。你的队伍获得1%暴击几率。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_CritQuintessence.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_CritQuintessencePlus",
-  "name": "暴击符文+",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "获得14金币。你的队伍获得1%暴击几率。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_CritQuintessencePlus.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_CryMeARiver",
   "name": "泪流成河",
   "en": null,
@@ -24734,20 +25714,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_CryMeARiver.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_CursedCrown",
-  "name": "诅咒冠冕",
-  "en": null,
-  "tier": "棱彩",
-  "rarityKey": "prismatic",
-  "desc": "获得+2最大队伍规模，但你在输掉一场玩家对战回合后会承受2倍的玩家伤害。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_CursedCrown.jpg",
   "sets": [
    "s19"
   ]
@@ -24781,48 +25747,6 @@
   ]
  },
  {
-  "id": "DA_StrangeDuet",
-  "name": "奇异二重奏",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "战斗开始时，你独立成对的友军获得3%伤害减免和5%伤害增幅。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_StrangeDuet.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_StrangeDuetII",
-  "name": "奇异二重奏 II",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "战斗开始时，你独立成对的友军获得5%伤害减免和8%伤害增幅。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_StrangeDuetII.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_StrangeDuetIII",
-  "name": "奇异二重奏 III",
-  "en": null,
-  "tier": "棱彩",
-  "rarityKey": "prismatic",
-  "desc": "战斗开始时，你独立成对的友军获得8%伤害减免和14%伤害增幅。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_StrangeDuetIII.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_DeadlierBlades",
   "name": "更要命的战刃",
   "en": null,
@@ -24851,48 +25775,6 @@
   ]
  },
  {
-  "id": "DA_DemonVision19_Deathbringer",
-  "name": "寄灭绝于偶像",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "【摇滚恶魔】弈子或【地狱偶像】每参与2次击杀，就会为【地狱偶像】永久提供15生命值、2%物理加成和法术加成。获得1个【韦鲁斯】、1个【奥拉夫】和1个【卡蜜尔】。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_DemonVision19_Deathbringer.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_DemonVision19_RockAllNite",
-  "name": "彻夜摇滚",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "【摇滚恶魔】弈子获得10%物理加成和法术加成。【地狱偶像】每存活2秒，他们还会再获得1%该加成。获得1个【韦鲁斯】、1个【奥拉夫】和1个【卡蜜尔】。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_DemonVision19_RockAllNite.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_DoubleTrouble",
-  "name": "好事成双",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "如果你恰好登场了相同英雄的2个弈子，那么他们都会获得30%物理加成和法术加成、30护甲和魔法抗性。当你将弈子升至3星时，获得该英雄的1个2星弈子。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_DoubleTrouble.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_Dummify",
   "name": "假人化",
   "en": null,
@@ -24902,34 +25784,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_Dummify.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_DuoQueue",
-  "name": "双排",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "获得2个随机5费弈子和2件相同的随机基础装备。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_DuoQueue.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_DuplicatorDeal",
-  "name": "盗宗逆徒",
-  "en": null,
-  "tier": "棱彩",
-  "rarityKey": "prismatic",
-  "desc": "获得3个【英雄复制器】。但你不能再将弈子升至3星。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_DuplicatorDeal.png",
   "sets": [
    "s19"
   ]
@@ -24972,20 +25826,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_ElectrochargeII.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Elise19_HeroAugment",
-  "name": "齿痕",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "获得1个【伊莉丝】。你最强大的那个【伊莉丝】成为一个魔法刺客，且可以噬咬敌人1次。她在获得击杀后，可以再次噬咬低生命值的敌人。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_Elise19_HeroAugment.png",
   "sets": [
    "s19"
   ]
@@ -25103,62 +25943,6 @@
   ]
  },
  {
-  "id": "DA_FeelingLuckyPlus",
-  "name": "手气不错+",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "获得18金币，然后抛掷1枚硬币。如果硬币正面朝上，额外获得6金币。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_FeelingLuckyPlus.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_FighterApprentice",
-  "name": "战士学徒",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "获得【拳套】。在3个玩家对战回合后，获得1个【锁子甲】。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_FighterApprentice.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_FighterFlight",
-  "name": "战斗机编队",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "你的战士和刺客移动得更快，并获得10%攻击速度。当生命值低于50%时，这些加成翻倍。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_FighterFlight.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_FighterFlightII",
-  "name": "战斗机编队 II",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "你的战士和刺客移动得更快，并获得18%攻击速度。当生命值低于50%时，这些加成翻倍。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_FighterFlightII.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_FindYourCenter",
   "name": "C位的觉悟",
   "en": null,
@@ -25243,20 +26027,6 @@
   ]
  },
  {
-  "id": "DA_FourFourTime",
-  "name": "四分之四拍",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "立刻获得4金币、4玩家生命值和4次刷新，并在4个回合后获得1个随机4费弈子。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_FourFourTime.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_FrontlineFoundation",
   "name": "前线地基",
   "en": null,
@@ -25294,34 +26064,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_GainGold.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_GainGoldPlus",
-  "name": "获得28金币",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "获得28金币。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_GainGoldPlus.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_KnowledgeDownloadII",
-  "name": "知识下载 II",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "获得30经验值。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_KnowledgeDownloadII.png",
   "sets": [
    "s19"
   ]
@@ -25378,20 +26120,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_GlassCannon_Silver.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Glitterbomb19_RerollExe",
-  "name": "刷新.exe",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "每阶段开始时(以及当前阶段)，获得2次免费刷新，你每拥有250来自【高能流行】的【热度】，还会再获得1次。获得1个2星【吉格斯】。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_Glitterbomb19_RerollExe.png",
   "sets": [
    "s19"
   ]
@@ -25481,20 +26209,6 @@
   ]
  },
  {
-  "id": "DA_GoodFOURtune",
-  "name": "四喜临门",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "开启一个由2星4费弈子组成的商店。你只能购买其中一个。获得16金币。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_GoodFOURtune.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_GoodForSomethingI",
   "name": "有用之材",
   "en": null,
@@ -25574,34 +26288,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_HealingOrbsII.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_HeartOfSteel",
-  "name": "心之钢",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "获得1个【坚定之心】。【坚定之心】的携带者每存活10秒，【坚定之心】就会额外获得18永久最大生命值。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_HeartOfSteel.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Heavenscale19_TheImmortalJourney",
-  "name": "我欲成仙",
-  "en": null,
-  "tier": "棱彩",
-  "rarityKey": "prismatic",
-  "desc": "获得1个【霞】、1个【朔极之矛】和10金币。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_Heavenscale19_TheImmortalJourney.png",
   "sets": [
    "s19"
   ]
@@ -25761,48 +26447,6 @@
   ]
  },
  {
-  "id": "DA_IonicSpark19_ForeverBurningBrighter",
-  "name": "各绽异彩，光芒万丈",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "你的【离子火花】弈子获得5%物理加成和法术加成，每收到粉丝们赠送的50份【礼物】，该加成就会永久提升1%。获得1个【伊莉丝】、1个【芸阿娜】和1个【安妮】。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_IonicSpark19_ForeverBurningBrighter.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_IonicSpark19_LightUpTheSky",
-  "name": "夜空正被点亮",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "每3秒，生命值最高的3个敌人会受到相当于5%最大生命值的魔法伤害。你每登场1个【离子火花】弈子，该伤害还会再提升1%。获得1个【伊莉丝】、1个【芸阿娜】和1个【安妮】。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_IonicSpark19_LightUpTheSky.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_IonicSpark19_OurHeartsAligned",
-  "name": "声浪高涨，心跳合拍",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "【离子火花】弈子每合计消耗650法力值，所有【离子火花】弈子就会获得持续6秒的相当于10%最大生命值的护盾值。获得1个【伊莉丝】、1个【芸阿娜】和1个【安妮】。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_IonicSpark19_OurHeartsAligned.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_IronAssets",
   "name": "黑铁资产",
   "en": null,
@@ -25845,62 +26489,6 @@
   ]
  },
  {
-  "id": "DA_Jazz19_DigOnThis",
-  "name": "洗耳恭听",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "你的【爵士乐】弈子从【爵士乐】羁绊中获得的生命值和伤害增幅提升220%。获得1个【卢锡安】和1个【加里奥】。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_Jazz19_DigOnThis.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_KDA19_RunningWild",
-  "name": "叫嚣着狂乱的极致",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "战斗开始时，你最强大的2个且身上的装备件数未达到3的【K/DA】弈子获得1件临时的推荐装备和30生命值。获得1个【妮蔻】和1个【莉莉娅】。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_KDA19_RunningWild.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_KDA19_StarPower",
-  "name": "巨星能量",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "当你将1个【K/DA】弈子升至2星时，免费获得1个【K/DA】弈子。获得1个【莉莉娅】和1个【妮蔻】。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_KDA19_StarPower.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Kennen19_HeroAugment",
-  "name": "他是电 他是光",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "获得1个【凯南】。你最强大的那个【凯南】成为一个魔法刺客。他在获得击杀后，会永久增加其技能的真实伤害。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_Kennen19_HeroAugment.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_KickStart",
   "name": "博弈开启",
   "en": null,
@@ -25924,20 +26512,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_Kingslayer.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_KnowledgeDownloadI",
-  "name": "知识下载",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "获得20经验值。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_KnowledgeDownloadI.png",
   "sets": [
    "s19"
   ]
@@ -26013,20 +26587,6 @@
   ]
  },
  {
-  "id": "DA_Lillia19_HeroAugment",
-  "name": "我又蹦又唱",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "获得1个【莉莉娅】。你最强大的那个【莉莉娅】成为一个魔法战士，围绕着棋盘蹦蹦跳跳，并造成可叠加的持续魔法伤害。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_Lillia19_HeroAugment.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_LivingForge",
   "name": "活体锻炉",
   "en": null,
@@ -26083,20 +26643,6 @@
   ]
  },
  {
-  "id": "DA_MadScience",
-  "name": "科学狂人",
-  "en": null,
-  "tier": "棱彩",
-  "rarityKey": "prismatic",
-  "desc": "每名友军会随机变得更大或更小。\n\n变大的友军获得12%最大生命值、16%物理加成和法术加成。变小的友军获得11%伤害减免和16%攻击速度",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_MadScience.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_MagicRoll",
   "name": "魔法投掷",
   "en": null,
@@ -26134,20 +26680,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_MakeshiftArmorII.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_MarksmanApprentice",
-  "name": "射手学徒",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "获得1个【反曲之弓】。在3个玩家对战回合后，获得1个【暴风大剑】。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_MarksmanApprentice.png",
   "sets": [
    "s19"
   ]
@@ -26279,48 +26811,6 @@
   ]
  },
  {
-  "id": "DA_Oceansong19_EconAugment",
-  "name": "赶海",
-  "en": null,
-  "tier": "棱彩",
-  "rarityKey": "prismatic",
-  "desc": "在每场玩家对战后，被【海之歌】乐器强化的每个不同的【海之歌】弈子都有几率发掘一些战利品！获得1个【塔里克】、1个【佐伊】和1个【雷克顿】。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_Oceansong19_EconAugment.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Olaf19_HeroAugment",
-  "name": "狂斧渐强音",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "获得1个【奥拉夫】。你最强大的那个【奥拉夫】成为一个远程物理射手。他的技能现在是单体目标技能，每次施放都会使该技能变得更强。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_Olaf19_HeroAugment.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Omelas",
-  "name": "假人祭品",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "获得1个拥有60%伤害减免的【训练假人】。在它存活时，你的弈子受到的所有伤害都会转移给该假人。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_Omelas.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_OneBuffTwoBuff",
   "name": "1个霸符，2个霸符",
   "en": null,
@@ -26349,20 +26839,6 @@
   ]
  },
  {
-  "id": "DA_OneTwosThree",
-  "name": "一二二三",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "获得2个1费弈子、2个2费弈子和1个3费弈子。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_OneTwosThree.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_PandorasBench",
   "name": "潘朵拉的备战席",
   "en": null,
@@ -26372,20 +26848,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_PandorasBench.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_PandorasBox",
-  "name": "超级变形重组器",
-  "en": null,
-  "tier": "棱彩",
-  "rarityKey": "prismatic",
-  "desc": "你棋盘上的弈子永久变形为1个比自身高1费的随机弈子(最高5费)。然后重铸你的所有装备，获得1个随机黄金阶强化符文，并获得1件随机成装。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_PandorasBox.png",
   "sets": [
    "s19"
   ]
@@ -26475,20 +26937,6 @@
   ]
  },
  {
-  "id": "DA_Pentakill19_GatheringStorm",
-  "name": "风暴聚集",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "每次通过【五杀乐队】羁绊处决1个敌人时，你的【五杀乐队】弈子都会永久获得6生命值。获得1个【奥拉夫】、1个【纳尔】和1个【卡尔萨斯】。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_Pentakill19_GatheringStorm.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_Pilfer",
   "name": "挖角",
   "en": null,
@@ -26498,20 +26946,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_Pilfer.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Pinata",
-  "name": "皮纳塔",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "获得1个携带着3个【巨人腰带】的【训练假人】。你的【训练假人】每受到700伤害，就会掉落1金币。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_Pinata.png",
   "sets": [
    "s19"
   ]
@@ -26643,20 +27077,6 @@
   ]
  },
  {
-  "id": "DA_RanduinsOmenAugment",
-  "name": "兰顿之兆",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "获得1个【兰顿之兆】，该装备能提供40护甲和魔法抗性给携带者和1格内的友军。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_RanduinsOmenAugment.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_Recombobulator",
   "name": "变形重组器",
   "en": null,
@@ -26666,34 +27086,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_Recombobulator.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Renegade19_HighRolling",
-  "name": "丶掷骰犭王人灬",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "【非主流】击杀敌人时有几率掉落战利品，且该几率会基于暴击几率提升。战利品的价值也可以触发暴击，从而提供更多的奖励。获得1个【奇亚娜】。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_Renegade19_HighRolling.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Renekton19_HeroAugment",
-  "name": "救生员值班中",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "获得1个【雷克顿】。你最强大的那个【雷克顿】成为一个物理战士。他在战斗开始时会惬意地晒着日光浴，但当1名友军陷入危险时会跳入战场。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_Renekton19_HeroAugment.png",
   "sets": [
    "s19"
   ]
@@ -26713,34 +27105,6 @@
   ]
  },
  {
-  "id": "DA_ReunionShowI",
-  "name": "重聚演出",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "获得总价值10金币且拥有同一羁绊的弈子。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_ReunionShowI.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_ReunionShowII",
-  "name": "重聚演出 II",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "获得总价值16金币且拥有同一羁绊的弈子。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_ReunionShowII.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_RollingForDays",
   "name": "D个痛快！",
   "en": null,
@@ -26750,20 +27114,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_RollingForDays.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Royalties",
-  "name": "版税",
-  "en": null,
-  "tier": "棱彩",
-  "rarityKey": "prismatic",
-  "desc": "获得1个【金铲铲冠冕】和2金币。在剩余游戏时间内，每回合获得2金币。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_Royalties.png",
   "sets": [
    "s19"
   ]
@@ -26806,20 +27156,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_SeraphimsStaff.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_Sett19_HeroAugment",
-  "name": "爆梗重拳",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "获得1个【瑟提】。你最强大的那个【瑟提】成为一个物理战士。他现在可以出拳处决敌人，并将其揍飞。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_Sett19_HeroAugment.png",
   "sets": [
    "s19"
   ]
@@ -27077,20 +27413,6 @@
   ]
  },
  {
-  "id": "DA_StaffSmith1",
-  "name": "杖之工匠",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "获得1件由【无用大棒】合成的随机成装。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_StaffSmith1.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_Staffsmith",
   "name": "杖之工匠 II",
   "en": null,
@@ -27100,76 +27422,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_Staffsmith.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_StarOfTheShow",
-  "name": "大明星",
-  "en": null,
-  "tier": "棱彩",
-  "rarityKey": "prismatic",
-  "desc": "获得1个2星1费非坦克弈子和1个该弈子某一羁绊的纹章。在3-1回合，额外获得6个该弈子的1星复制体。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_StarOfTheShow.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_StatsOnStats",
-  "name": "属性叠属性",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "立刻以及每过5个回合，获得2个提升属性的消耗品。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_StatsOnStats.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_StatsOnStatsII",
-  "name": "属性叠属性 II",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "立刻以及每过5个回合，获得3个提升属性的消耗品。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_StatsOnStatsII.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_KeepingTempo",
-  "name": "跟上节奏",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "在赢得玩家对战后，获得1次免费商店刷新。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_KeepingTempo.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_SubmitToThePit",
-  "name": "冲进舞池",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "你和你的对手的前2排变为舞池。友军每在舞池中停留1秒，就会获得2.5%物理加成和法术加成。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_SubmitToThePit.jpg",
   "sets": [
    "s19"
   ]
@@ -27189,20 +27441,6 @@
   ]
  },
  {
-  "id": "DA_Swiftstriker19_DeathByAThousandCuts",
-  "name": "千刀万剐",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "在【迅击鼓手】攻击250次和1000次后，都会获得1个【成装锻造器】和7金币。获得1个【吉格斯】和1个【芸阿娜】。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_Swiftstriker19_DeathByAThousandCuts.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_SwordOverflow",
   "name": "大剑溢流",
   "en": null,
@@ -27212,20 +27450,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_SwordOverflow.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_SwordSmith1",
-  "name": "剑之工匠",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "获得1件由【暴风大剑】合成的随机成装。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_SwordSmith1.png",
   "sets": [
    "s19"
   ]
@@ -27259,20 +27483,6 @@
   ]
  },
  {
-  "id": "DA_TankApprentice",
-  "name": "坦克学徒",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "获得1个【巨人腰带】。在3个玩家对战回合后，获得1个【负极斗篷】。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_TankApprentice.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_TeamBuilding",
   "name": "团队建设",
   "en": null,
@@ -27282,48 +27492,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_TeamBuilding.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_ThatsThatEspresso",
-  "name": "浓缩咖啡",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "获得1个【反曲之弓】。你的队伍获得10%攻击速度。战斗开始12秒后，该加成提升至30%。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_ThatsThatEspresso.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_TheDrop",
-  "name": "Drop",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "战斗开始12秒后，你的队伍治疗12%最大生命值，并且敌人受到相当于8%最大生命值的真实伤害。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_TheDrop.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_TheDropGold",
-  "name": "Drop II",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "战斗开始12秒后，你的队伍治疗16%最大生命值，并且敌人受到相当于12%最大生命值的真实伤害。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_TheDropGold.png",
   "sets": [
    "s19"
   ]
@@ -27380,34 +27548,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_TheTraitTreePlus.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_ThreeFourTime",
-  "name": "四分之三拍",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "立刻获得3金币、3玩家生命值和3次刷新，并在4个回合后获得1个随机3费弈子。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_ThreeFourTime.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_ThreeStepsAhead",
-  "name": "武者之心，灭而后生",
-  "en": null,
-  "tier": "棱彩",
-  "rarityKey": "prismatic",
-  "desc": "你下3次输掉玩家对战时，每次都会获得1个5费弈子和2件基础装备。\n\n2026【星神】全球总决赛",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_ThreeStepsAhead.png",
   "sets": [
    "s19"
   ]
@@ -27497,20 +27637,6 @@
   ]
  },
  {
-  "id": "DA_TrueDamage19_PainIntoPassion",
-  "name": "化痛苦为激情",
-  "en": null,
-  "tier": "棱彩",
-  "rarityKey": "prismatic",
-  "desc": "处于A面时，你每收集30【珠光贵气】，【真实伤害】弈子就会获得1%攻击速度和10生命值。处于B面时，输掉战斗后获得3金币。\n\n获得1个【凯南】、1个【奇亚娜】和1个【赛娜】。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_TrueDamage19_PainIntoPassion.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_TwinGuardians",
   "name": "双子守护神",
   "en": null,
@@ -27562,76 +27688,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_UrfsGrabBag.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_BlindBox",
-  "name": "盲盒",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "获得1个随机黄金阶强化符文，但会失去5金币。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_BlindBox.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_BlindBoxII",
-  "name": "盲盒 II",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "获得1个随机棱彩阶强化符文，但会失去8金币。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_BlindBoxII.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_BlindBoxIIPlus",
-  "name": "盲盒 II",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "获得1个随机棱彩阶强化符文，但会失去12金币。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_BlindBoxIIPlus.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_BlindBoxPlus",
-  "name": "盲盒",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "获得1个随机黄金阶强化符文，但会失去8金币。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_BlindBoxPlus.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_BlindBoxPlusPlus",
-  "name": "盲盒",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "获得1个随机黄金阶强化符文，但会失去14金币。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_BlindBoxPlusPlus.png",
   "sets": [
    "s19"
   ]
@@ -27721,20 +27777,6 @@
   ]
  },
  {
-  "id": "DA_WorldTour",
-  "name": "世界巡演",
-  "en": null,
-  "tier": "银",
-  "rarityKey": "silver",
-  "desc": "每过7场玩家对战，获得1个【成装锻造器】。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_WorldTour.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
   "id": "DA_WorththeWait",
   "name": "值得等待",
   "en": null,
@@ -27786,48 +27828,6 @@
   "effects": {},
   "traits": [],
   "icon": "assets/icons/s19_aug_DA_YoungAndWildAndFree.jpg",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_ZZRotAugment",
-  "name": "兹若特传送门",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "获得1个【兹若特传送门】，该装备能召唤1个大型虚灵。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_ZZRotAugment.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_ZekesHeraldAugment",
-  "name": "基克的先驱",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "获得1个【基克的先驱】，该装备能提供33%攻击速度给携带者和同一排2格内的友军。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_ZekesHeraldAugment.png",
-  "sets": [
-   "s19"
-  ]
- },
- {
-  "id": "DA_19_HundredPercentChanceOfSlay",
-  "name": "100%的风头归我",
-  "en": null,
-  "tier": "金",
-  "rarityKey": "gold",
-  "desc": "获得1个【卡莎】和1个【伊芙琳】。你最强大的那个【卡莎】每次攻击时，她和你最强大的那个【伊芙琳】都会获得3%暴击几率。达到100%时，【伊芙琳】会处决生命值低于12%的敌人。",
-  "effects": {},
-  "traits": [],
-  "icon": "assets/icons/s19_aug_DA_19_HundredPercentChanceOfSlay.png",
   "sets": [
    "s19"
   ]

@@ -4,7 +4,7 @@
   "https://raw.communitydragon.org/latest/cdragon/tft/zh_cn.json",
   "https://raw.communitydragon.org/latest/cdragon/tft/en_us.json"
  ],
- "fetchedAt": "2026-12-25 07:50:43",
+ "fetchedAt": "2026-12-26 07:31:39",
  "locale": "zh_cn",
  "sets": [
   "s3",
@@ -18,8 +18,8 @@
   "s19"
  ],
  "counts": {
-  "augments": 1225,
-  "items": 1914
+  "augments": 1576,
+  "items": 2059
  },
  "perSet": {
   "s3": {
@@ -99,6 +99,11 @@
    "name": "自然之力",
    "champions": 65,
    "traits": 35
+  },
+  "s19": {
+   "name": "棱彩音乐盛典",
+   "champions": 94,
+   "traits": 47
   }
  },
  "extraSource": {
@@ -113,7 +118,7 @@
   "S19": {
    "source": "OP.GG 中文站（页面内嵌 RSC，原始来源为 Riot 游戏文件）",
    "url": "https://op.gg/zh-cn/tft/meta-trends/item",
-   "fetchedAt": "2026-12-25 17:39:48",
+   "fetchedAt": "2026-12-26 07:31:37",
    "augments": 351,
    "items": 145,
    "note": "S19 尚未进入 CommunityDragon cdragon/tft JSON；符文专家评级源版本 19.2b"
