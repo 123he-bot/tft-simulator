@@ -4,7 +4,7 @@
   "https://raw.communitydragon.org/latest/cdragon/tft/zh_cn.json",
   "https://raw.communitydragon.org/latest/cdragon/tft/en_us.json"
  ],
- "fetchedAt": "2026-12-27 07:30:17",
+ "fetchedAt": "2026-12-28 08:29:38",
  "locale": "zh_cn",
  "sets": [
   "s3",
@@ -118,7 +118,7 @@
   "S19": {
    "source": "OP.GG 中文站（页面内嵌 RSC，原始来源为 Riot 游戏文件）",
    "url": "https://op.gg/zh-cn/tft/meta-trends/item",
-   "fetchedAt": "2026-12-27 07:30:16",
+   "fetchedAt": "2026-12-28 08:29:36",
    "augments": 351,
    "items": 145,
    "note": "S19 尚未进入 CommunityDragon cdragon/tft JSON；符文专家评级源版本 19.2b"
