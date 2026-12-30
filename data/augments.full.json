@@ -6586,25 +6586,6 @@
   ]
  },
  {
-  "id": "DA_ZZRotAugment",
-  "name": "兹若特传送门",
-  "en": "Zz'Rot Portal",
-  "tier": "特殊",
-  "rarityKey": null,
-  "desc": "获得1个【兹若特传送门】，该装备能召唤1个大型虚灵。",
-  "effects": {
-   "AllyAS": 1.3,
-   "AllyHexes": 2,
-   "Health": 150
-  },
-  "traits": [],
-  "icon": "assets/icons/t_augmenticon_zzrot_portal.png",
-  "sets": [
-   "s18",
-   "s19"
-  ]
- },
- {
   "id": "TFT10_Augment_CrashTestDummies",
   "name": "碰撞测试假人",
   "en": "Crash Test Dummies",

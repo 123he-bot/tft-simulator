@@ -4,7 +4,7 @@
   "https://raw.communitydragon.org/latest/cdragon/tft/zh_cn.json",
   "https://raw.communitydragon.org/latest/cdragon/tft/en_us.json"
  ],
- "fetchedAt": "2026-12-29 08:36:18",
+ "fetchedAt": "2026-12-30 08:11:14",
  "locale": "zh_cn",
  "sets": [
   "s3",
@@ -18,7 +18,7 @@
   "s19"
  ],
  "counts": {
-  "augments": 1673,
+  "augments": 1672,
   "items": 1725
  },
  "perSet": {
@@ -51,11 +51,11 @@
    "items": 803
   },
   "s18": {
-   "augments": 349,
+   "augments": 348,
    "items": 172
   },
   "s19": {
-   "augments": 700,
+   "augments": 699,
    "items": 317
   }
  },
@@ -118,7 +118,7 @@
   "S19": {
    "source": "OP.GG 中文站（页面内嵌 RSC，原始来源为 Riot 游戏文件）",
    "url": "https://op.gg/zh-cn/tft/meta-trends/item",
-   "fetchedAt": "2026-12-29 08:36:17",
+   "fetchedAt": "2026-12-30 08:11:13",
    "augments": 351,
    "items": 145,
    "note": "S19 尚未进入 CommunityDragon cdragon/tft JSON；符文专家评级源版本 19.2b"
